@@ -1,0 +1,7459 @@
+{
+ "study": {
+  "root_seed": 20261224,
+  "epochs": 100,
+  "shots": 1000,
+  "base_p": 0.003,
+  "distances": [
+   3,
+   5
+  ],
+  "scenarios": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7"
+  ],
+  "primary": [
+   "S3",
+   "S4",
+   "S5",
+   "S6"
+  ],
+  "headroom_cutoff": 0.05,
+  "harm_limit": 1.02,
+  "trajectories": {
+   "headroom": 24,
+   "validation": 12,
+   "test": 24
+  }
+ },
+ "settings": {
+  "root_seed": 20261224,
+  "epochs": 100,
+  "shots": 1000,
+  "base_p": 0.003,
+  "window": 3,
+  "window_prior_sd": 0.3,
+  "filter": {
+   "quiet_sd": 0.003,
+   "drift_sd": 0.01,
+   "jump_sd": 1.0,
+   "persistence": 0.9,
+   "stay": 0.97,
+   "jump_prob": 0.03,
+   "spatial": 0.6,
+   "length": 1.2
+  },
+  "gate": {
+   "window": 6,
+   "margin": 3.0,
+   "max_nis": 8.0
+  }
+ },
+ "packages": {
+  "stim": "1.16.0",
+  "pymatching": "2.4.0",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "python": "3.11.9",
+ "seconds": 751.4,
+ "results": [
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "static_average": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "true_rates": {
+     "matching": 2164,
+     "correlated": 1908
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "static_average": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "true_rates": {
+     "matching": 2023,
+     "correlated": 1721
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "static_average": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "true_rates": {
+     "matching": 2224,
+     "correlated": 1885
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "static_average": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "true_rates": {
+     "matching": 1833,
+     "correlated": 1583
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "static_average": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "true_rates": {
+     "matching": 2001,
+     "correlated": 1709
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "static_average": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "true_rates": {
+     "matching": 1553,
+     "correlated": 1316
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "static_average": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "true_rates": {
+     "matching": 1960,
+     "correlated": 1713
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "static_average": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "true_rates": {
+     "matching": 2012,
+     "correlated": 1737
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1742,
+     "correlated": 1477
+    },
+    "static_average": {
+     "matching": 1742,
+     "correlated": 1477
+    },
+    "true_rates": {
+     "matching": 1742,
+     "correlated": 1477
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2544,
+     "correlated": 2193
+    },
+    "static_average": {
+     "matching": 2544,
+     "correlated": 2193
+    },
+    "true_rates": {
+     "matching": 2544,
+     "correlated": 2193
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1805,
+     "correlated": 1529
+    },
+    "static_average": {
+     "matching": 1805,
+     "correlated": 1529
+    },
+    "true_rates": {
+     "matching": 1805,
+     "correlated": 1529
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2237,
+     "correlated": 1933
+    },
+    "static_average": {
+     "matching": 2237,
+     "correlated": 1933
+    },
+    "true_rates": {
+     "matching": 2237,
+     "correlated": 1933
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2264,
+     "correlated": 1922
+    },
+    "static_average": {
+     "matching": 2264,
+     "correlated": 1922
+    },
+    "true_rates": {
+     "matching": 2264,
+     "correlated": 1922
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2272,
+     "correlated": 1876
+    },
+    "static_average": {
+     "matching": 2272,
+     "correlated": 1876
+    },
+    "true_rates": {
+     "matching": 2272,
+     "correlated": 1876
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2399,
+     "correlated": 2017
+    },
+    "static_average": {
+     "matching": 2399,
+     "correlated": 2017
+    },
+    "true_rates": {
+     "matching": 2399,
+     "correlated": 2017
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1946,
+     "correlated": 1718
+    },
+    "static_average": {
+     "matching": 1946,
+     "correlated": 1718
+    },
+    "true_rates": {
+     "matching": 1946,
+     "correlated": 1718
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1984,
+     "correlated": 1652
+    },
+    "static_average": {
+     "matching": 1984,
+     "correlated": 1652
+    },
+    "true_rates": {
+     "matching": 1984,
+     "correlated": 1652
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2412,
+     "correlated": 2042
+    },
+    "static_average": {
+     "matching": 2412,
+     "correlated": 2042
+    },
+    "true_rates": {
+     "matching": 2412,
+     "correlated": 2042
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2141,
+     "correlated": 1820
+    },
+    "static_average": {
+     "matching": 2141,
+     "correlated": 1820
+    },
+    "true_rates": {
+     "matching": 2141,
+     "correlated": 1820
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1760,
+     "correlated": 1496
+    },
+    "static_average": {
+     "matching": 1760,
+     "correlated": 1496
+    },
+    "true_rates": {
+     "matching": 1760,
+     "correlated": 1496
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1732,
+     "correlated": 1453
+    },
+    "static_average": {
+     "matching": 1732,
+     "correlated": 1453
+    },
+    "true_rates": {
+     "matching": 1732,
+     "correlated": 1453
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1750,
+     "correlated": 1540
+    },
+    "static_average": {
+     "matching": 1750,
+     "correlated": 1540
+    },
+    "true_rates": {
+     "matching": 1750,
+     "correlated": 1540
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1618,
+     "correlated": 1395
+    },
+    "static_average": {
+     "matching": 1618,
+     "correlated": 1395
+    },
+    "true_rates": {
+     "matching": 1618,
+     "correlated": 1395
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1996,
+     "correlated": 1680
+    },
+    "static_average": {
+     "matching": 1996,
+     "correlated": 1680
+    },
+    "true_rates": {
+     "matching": 1996,
+     "correlated": 1680
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3743,
+     "correlated": 3238
+    },
+    "static_average": {
+     "matching": 3761,
+     "correlated": 3252
+    },
+    "true_rates": {
+     "matching": 3758,
+     "correlated": 3253
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6152,
+     "correlated": 5390
+    },
+    "static_average": {
+     "matching": 6164,
+     "correlated": 5455
+    },
+    "true_rates": {
+     "matching": 6169,
+     "correlated": 5470
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4161,
+     "correlated": 3645
+    },
+    "static_average": {
+     "matching": 4158,
+     "correlated": 3673
+    },
+    "true_rates": {
+     "matching": 4161,
+     "correlated": 3667
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3401,
+     "correlated": 2963
+    },
+    "static_average": {
+     "matching": 3403,
+     "correlated": 2961
+    },
+    "true_rates": {
+     "matching": 3403,
+     "correlated": 2957
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6982,
+     "correlated": 6179
+    },
+    "static_average": {
+     "matching": 6993,
+     "correlated": 6204
+    },
+    "true_rates": {
+     "matching": 6991,
+     "correlated": 6188
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6818,
+     "correlated": 6123
+    },
+    "static_average": {
+     "matching": 6865,
+     "correlated": 6176
+    },
+    "true_rates": {
+     "matching": 6863,
+     "correlated": 6183
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5012,
+     "correlated": 4488
+    },
+    "static_average": {
+     "matching": 5032,
+     "correlated": 4513
+    },
+    "true_rates": {
+     "matching": 5029,
+     "correlated": 4516
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3542,
+     "correlated": 3076
+    },
+    "static_average": {
+     "matching": 3550,
+     "correlated": 3085
+    },
+    "true_rates": {
+     "matching": 3549,
+     "correlated": 3096
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6184,
+     "correlated": 5374
+    },
+    "static_average": {
+     "matching": 6203,
+     "correlated": 5438
+    },
+    "true_rates": {
+     "matching": 6197,
+     "correlated": 5430
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5097,
+     "correlated": 4564
+    },
+    "static_average": {
+     "matching": 5131,
+     "correlated": 4578
+    },
+    "true_rates": {
+     "matching": 5131,
+     "correlated": 4568
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6609,
+     "correlated": 5893
+    },
+    "static_average": {
+     "matching": 6646,
+     "correlated": 5977
+    },
+    "true_rates": {
+     "matching": 6648,
+     "correlated": 5992
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5826,
+     "correlated": 5079
+    },
+    "static_average": {
+     "matching": 5852,
+     "correlated": 5167
+    },
+    "true_rates": {
+     "matching": 5853,
+     "correlated": 5156
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5046,
+     "correlated": 4477
+    },
+    "static_average": {
+     "matching": 5072,
+     "correlated": 4487
+    },
+    "true_rates": {
+     "matching": 5069,
+     "correlated": 4515
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4302,
+     "correlated": 3792
+    },
+    "static_average": {
+     "matching": 4322,
+     "correlated": 3816
+    },
+    "true_rates": {
+     "matching": 4323,
+     "correlated": 3832
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5632,
+     "correlated": 4944
+    },
+    "static_average": {
+     "matching": 5634,
+     "correlated": 4954
+    },
+    "true_rates": {
+     "matching": 5636,
+     "correlated": 4945
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4244,
+     "correlated": 3753
+    },
+    "static_average": {
+     "matching": 4261,
+     "correlated": 3788
+    },
+    "true_rates": {
+     "matching": 4259,
+     "correlated": 3779
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6550,
+     "correlated": 6034
+    },
+    "static_average": {
+     "matching": 6586,
+     "correlated": 6035
+    },
+    "true_rates": {
+     "matching": 6577,
+     "correlated": 6025
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5861,
+     "correlated": 5129
+    },
+    "static_average": {
+     "matching": 5876,
+     "correlated": 5144
+    },
+    "true_rates": {
+     "matching": 5884,
+     "correlated": 5191
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5657,
+     "correlated": 4910
+    },
+    "static_average": {
+     "matching": 5664,
+     "correlated": 4927
+    },
+    "true_rates": {
+     "matching": 5667,
+     "correlated": 4970
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5893,
+     "correlated": 5239
+    },
+    "static_average": {
+     "matching": 5943,
+     "correlated": 5281
+    },
+    "true_rates": {
+     "matching": 5944,
+     "correlated": 5273
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4599,
+     "correlated": 4124
+    },
+    "static_average": {
+     "matching": 4615,
+     "correlated": 4142
+    },
+    "true_rates": {
+     "matching": 4619,
+     "correlated": 4140
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5071,
+     "correlated": 4352
+    },
+    "static_average": {
+     "matching": 5082,
+     "correlated": 4360
+    },
+    "true_rates": {
+     "matching": 5084,
+     "correlated": 4350
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6554,
+     "correlated": 5844
+    },
+    "static_average": {
+     "matching": 6570,
+     "correlated": 5971
+    },
+    "true_rates": {
+     "matching": 6573,
+     "correlated": 5951
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6157,
+     "correlated": 5450
+    },
+    "static_average": {
+     "matching": 6168,
+     "correlated": 5455
+    },
+    "true_rates": {
+     "matching": 6179,
+     "correlated": 5453
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1936,
+     "correlated": 1693
+    },
+    "static_average": {
+     "matching": 1485,
+     "correlated": 1394
+    },
+    "true_rates": {
+     "matching": 1541,
+     "correlated": 1408
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4146,
+     "correlated": 3493
+    },
+    "static_average": {
+     "matching": 3963,
+     "correlated": 3564
+    },
+    "true_rates": {
+     "matching": 3939,
+     "correlated": 3509
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2038,
+     "correlated": 1764
+    },
+    "static_average": {
+     "matching": 1934,
+     "correlated": 1671
+    },
+    "true_rates": {
+     "matching": 1964,
+     "correlated": 1716
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2632,
+     "correlated": 2207
+    },
+    "static_average": {
+     "matching": 2641,
+     "correlated": 2244
+    },
+    "true_rates": {
+     "matching": 2589,
+     "correlated": 2237
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1732,
+     "correlated": 1595
+    },
+    "static_average": {
+     "matching": 1733,
+     "correlated": 1564
+    },
+    "true_rates": {
+     "matching": 1716,
+     "correlated": 1531
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5395,
+     "correlated": 4739
+    },
+    "static_average": {
+     "matching": 5311,
+     "correlated": 4611
+    },
+    "true_rates": {
+     "matching": 5214,
+     "correlated": 4572
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3352,
+     "correlated": 2858
+    },
+    "static_average": {
+     "matching": 3302,
+     "correlated": 2812
+    },
+    "true_rates": {
+     "matching": 3108,
+     "correlated": 2696
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2178,
+     "correlated": 1969
+    },
+    "static_average": {
+     "matching": 1970,
+     "correlated": 1716
+    },
+    "true_rates": {
+     "matching": 1908,
+     "correlated": 1640
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2174,
+     "correlated": 1876
+    },
+    "static_average": {
+     "matching": 2015,
+     "correlated": 1751
+    },
+    "true_rates": {
+     "matching": 1983,
+     "correlated": 1761
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2957,
+     "correlated": 2595
+    },
+    "static_average": {
+     "matching": 2710,
+     "correlated": 2456
+    },
+    "true_rates": {
+     "matching": 2624,
+     "correlated": 2389
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3686,
+     "correlated": 3265
+    },
+    "static_average": {
+     "matching": 3637,
+     "correlated": 3118
+    },
+    "true_rates": {
+     "matching": 3492,
+     "correlated": 2995
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3996,
+     "correlated": 3244
+    },
+    "static_average": {
+     "matching": 3352,
+     "correlated": 2992
+    },
+    "true_rates": {
+     "matching": 3340,
+     "correlated": 2889
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4544,
+     "correlated": 4197
+    },
+    "static_average": {
+     "matching": 4422,
+     "correlated": 4060
+    },
+    "true_rates": {
+     "matching": 4311,
+     "correlated": 3968
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3978,
+     "correlated": 3497
+    },
+    "static_average": {
+     "matching": 3919,
+     "correlated": 3490
+    },
+    "true_rates": {
+     "matching": 3928,
+     "correlated": 3491
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2368,
+     "correlated": 1955
+    },
+    "static_average": {
+     "matching": 2369,
+     "correlated": 1982
+    },
+    "true_rates": {
+     "matching": 2342,
+     "correlated": 2031
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3298,
+     "correlated": 2594
+    },
+    "static_average": {
+     "matching": 3268,
+     "correlated": 2673
+    },
+    "true_rates": {
+     "matching": 3236,
+     "correlated": 2734
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1548,
+     "correlated": 1352
+    },
+    "static_average": {
+     "matching": 1531,
+     "correlated": 1303
+    },
+    "true_rates": {
+     "matching": 1526,
+     "correlated": 1354
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4773,
+     "correlated": 3887
+    },
+    "static_average": {
+     "matching": 4738,
+     "correlated": 4139
+    },
+    "true_rates": {
+     "matching": 4641,
+     "correlated": 4181
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3407,
+     "correlated": 3050
+    },
+    "static_average": {
+     "matching": 3350,
+     "correlated": 3055
+    },
+    "true_rates": {
+     "matching": 3210,
+     "correlated": 2901
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1534,
+     "correlated": 1259
+    },
+    "static_average": {
+     "matching": 1454,
+     "correlated": 1256
+    },
+    "true_rates": {
+     "matching": 1432,
+     "correlated": 1262
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4207,
+     "correlated": 3825
+    },
+    "static_average": {
+     "matching": 4190,
+     "correlated": 3827
+    },
+    "true_rates": {
+     "matching": 4103,
+     "correlated": 3700
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4154,
+     "correlated": 3748
+    },
+    "static_average": {
+     "matching": 3896,
+     "correlated": 4103
+    },
+    "true_rates": {
+     "matching": 4023,
+     "correlated": 3702
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5263,
+     "correlated": 4718
+    },
+    "static_average": {
+     "matching": 4202,
+     "correlated": 3696
+    },
+    "true_rates": {
+     "matching": 4063,
+     "correlated": 3576
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2319,
+     "correlated": 2081
+    },
+    "static_average": {
+     "matching": 2253,
+     "correlated": 1952
+    },
+    "true_rates": {
+     "matching": 2206,
+     "correlated": 1936
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4540,
+     "correlated": 4200
+    },
+    "static_average": {
+     "matching": 4561,
+     "correlated": 3993
+    },
+    "true_rates": {
+     "matching": 4527,
+     "correlated": 3988
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5537,
+     "correlated": 4733
+    },
+    "static_average": {
+     "matching": 5343,
+     "correlated": 4627
+    },
+    "true_rates": {
+     "matching": 5094,
+     "correlated": 4466
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6457,
+     "correlated": 5860
+    },
+    "static_average": {
+     "matching": 5959,
+     "correlated": 5401
+    },
+    "true_rates": {
+     "matching": 5913,
+     "correlated": 5319
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7146,
+     "correlated": 6387
+    },
+    "static_average": {
+     "matching": 7016,
+     "correlated": 6133
+    },
+    "true_rates": {
+     "matching": 6605,
+     "correlated": 5912
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7710,
+     "correlated": 6982
+    },
+    "static_average": {
+     "matching": 7559,
+     "correlated": 6750
+    },
+    "true_rates": {
+     "matching": 7205,
+     "correlated": 6554
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5211,
+     "correlated": 4431
+    },
+    "static_average": {
+     "matching": 4875,
+     "correlated": 4208
+    },
+    "true_rates": {
+     "matching": 4915,
+     "correlated": 4229
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8689,
+     "correlated": 7650
+    },
+    "static_average": {
+     "matching": 7653,
+     "correlated": 7174
+    },
+    "true_rates": {
+     "matching": 7643,
+     "correlated": 6988
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5913,
+     "correlated": 5219
+    },
+    "static_average": {
+     "matching": 5778,
+     "correlated": 4992
+    },
+    "true_rates": {
+     "matching": 5482,
+     "correlated": 4828
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4626,
+     "correlated": 3922
+    },
+    "static_average": {
+     "matching": 4455,
+     "correlated": 3916
+    },
+    "true_rates": {
+     "matching": 4462,
+     "correlated": 3894
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6368,
+     "correlated": 5630
+    },
+    "static_average": {
+     "matching": 6339,
+     "correlated": 5565
+    },
+    "true_rates": {
+     "matching": 6251,
+     "correlated": 5442
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7463,
+     "correlated": 6242
+    },
+    "static_average": {
+     "matching": 7025,
+     "correlated": 6115
+    },
+    "true_rates": {
+     "matching": 6945,
+     "correlated": 6000
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5513,
+     "correlated": 4869
+    },
+    "static_average": {
+     "matching": 5530,
+     "correlated": 4784
+    },
+    "true_rates": {
+     "matching": 5507,
+     "correlated": 4764
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5551,
+     "correlated": 4887
+    },
+    "static_average": {
+     "matching": 5501,
+     "correlated": 4819
+    },
+    "true_rates": {
+     "matching": 5385,
+     "correlated": 4723
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5103,
+     "correlated": 4555
+    },
+    "static_average": {
+     "matching": 4633,
+     "correlated": 4114
+    },
+    "true_rates": {
+     "matching": 4487,
+     "correlated": 4047
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5850,
+     "correlated": 5260
+    },
+    "static_average": {
+     "matching": 5221,
+     "correlated": 4576
+    },
+    "true_rates": {
+     "matching": 5171,
+     "correlated": 4569
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4614,
+     "correlated": 4091
+    },
+    "static_average": {
+     "matching": 4605,
+     "correlated": 4076
+    },
+    "true_rates": {
+     "matching": 4550,
+     "correlated": 4032
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5325,
+     "correlated": 4559
+    },
+    "static_average": {
+     "matching": 5041,
+     "correlated": 4397
+    },
+    "true_rates": {
+     "matching": 4905,
+     "correlated": 4340
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4982,
+     "correlated": 4535
+    },
+    "static_average": {
+     "matching": 4654,
+     "correlated": 4278
+    },
+    "true_rates": {
+     "matching": 4668,
+     "correlated": 4246
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 9784,
+     "correlated": 8739
+    },
+    "static_average": {
+     "matching": 8182,
+     "correlated": 7625
+    },
+    "true_rates": {
+     "matching": 8228,
+     "correlated": 7464
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6099,
+     "correlated": 5441
+    },
+    "static_average": {
+     "matching": 5921,
+     "correlated": 5237
+    },
+    "true_rates": {
+     "matching": 5546,
+     "correlated": 4989
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7397,
+     "correlated": 6389
+    },
+    "static_average": {
+     "matching": 6478,
+     "correlated": 5819
+    },
+    "true_rates": {
+     "matching": 6423,
+     "correlated": 5639
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4800,
+     "correlated": 4252
+    },
+    "static_average": {
+     "matching": 4789,
+     "correlated": 4198
+    },
+    "true_rates": {
+     "matching": 4786,
+     "correlated": 4222
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5892,
+     "correlated": 5178
+    },
+    "static_average": {
+     "matching": 5890,
+     "correlated": 5073
+    },
+    "true_rates": {
+     "matching": 5830,
+     "correlated": 5037
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8207,
+     "correlated": 7875
+    },
+    "static_average": {
+     "matching": 7516,
+     "correlated": 6732
+    },
+    "true_rates": {
+     "matching": 7385,
+     "correlated": 6648
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6356,
+     "correlated": 6026
+    },
+    "static_average": {
+     "matching": 5751,
+     "correlated": 5295
+    },
+    "true_rates": {
+     "matching": 5374,
+     "correlated": 4886
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3455,
+     "correlated": 2911
+    },
+    "static_average": {
+     "matching": 3192,
+     "correlated": 2768
+    },
+    "true_rates": {
+     "matching": 3092,
+     "correlated": 2679
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5690,
+     "correlated": 4920
+    },
+    "static_average": {
+     "matching": 5294,
+     "correlated": 4656
+    },
+    "true_rates": {
+     "matching": 5337,
+     "correlated": 4633
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5352,
+     "correlated": 4691
+    },
+    "static_average": {
+     "matching": 4427,
+     "correlated": 4031
+    },
+    "true_rates": {
+     "matching": 4413,
+     "correlated": 3852
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6237,
+     "correlated": 5232
+    },
+    "static_average": {
+     "matching": 5903,
+     "correlated": 5370
+    },
+    "true_rates": {
+     "matching": 5942,
+     "correlated": 5181
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5595,
+     "correlated": 4857
+    },
+    "static_average": {
+     "matching": 5371,
+     "correlated": 4804
+    },
+    "true_rates": {
+     "matching": 5293,
+     "correlated": 4778
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5744,
+     "correlated": 4776
+    },
+    "static_average": {
+     "matching": 5562,
+     "correlated": 4632
+    },
+    "true_rates": {
+     "matching": 5438,
+     "correlated": 4595
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3586,
+     "correlated": 3088
+    },
+    "static_average": {
+     "matching": 3162,
+     "correlated": 2841
+    },
+    "true_rates": {
+     "matching": 3106,
+     "correlated": 2828
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5247,
+     "correlated": 4681
+    },
+    "static_average": {
+     "matching": 5213,
+     "correlated": 4590
+    },
+    "true_rates": {
+     "matching": 5152,
+     "correlated": 4686
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3046,
+     "correlated": 2732
+    },
+    "static_average": {
+     "matching": 2960,
+     "correlated": 2622
+    },
+    "true_rates": {
+     "matching": 2860,
+     "correlated": 2495
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5789,
+     "correlated": 5454
+    },
+    "static_average": {
+     "matching": 5131,
+     "correlated": 4691
+    },
+    "true_rates": {
+     "matching": 5095,
+     "correlated": 4515
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3513,
+     "correlated": 3108
+    },
+    "static_average": {
+     "matching": 3507,
+     "correlated": 3208
+    },
+    "true_rates": {
+     "matching": 3473,
+     "correlated": 3188
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4893,
+     "correlated": 4066
+    },
+    "static_average": {
+     "matching": 4402,
+     "correlated": 3902
+    },
+    "true_rates": {
+     "matching": 4381,
+     "correlated": 3768
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5389,
+     "correlated": 4561
+    },
+    "static_average": {
+     "matching": 5066,
+     "correlated": 4339
+    },
+    "true_rates": {
+     "matching": 5011,
+     "correlated": 4199
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4505,
+     "correlated": 3889
+    },
+    "static_average": {
+     "matching": 3271,
+     "correlated": 3022
+    },
+    "true_rates": {
+     "matching": 3273,
+     "correlated": 2927
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4846,
+     "correlated": 4200
+    },
+    "static_average": {
+     "matching": 4849,
+     "correlated": 4189
+    },
+    "true_rates": {
+     "matching": 4811,
+     "correlated": 4168
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5446,
+     "correlated": 4752
+    },
+    "static_average": {
+     "matching": 5179,
+     "correlated": 4518
+    },
+    "true_rates": {
+     "matching": 5037,
+     "correlated": 4353
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5564,
+     "correlated": 4811
+    },
+    "static_average": {
+     "matching": 4875,
+     "correlated": 4258
+    },
+    "true_rates": {
+     "matching": 4762,
+     "correlated": 4232
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4308,
+     "correlated": 3609
+    },
+    "static_average": {
+     "matching": 4212,
+     "correlated": 3546
+    },
+    "true_rates": {
+     "matching": 4126,
+     "correlated": 3594
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3020,
+     "correlated": 2619
+    },
+    "static_average": {
+     "matching": 2871,
+     "correlated": 2434
+    },
+    "true_rates": {
+     "matching": 2843,
+     "correlated": 2364
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5382,
+     "correlated": 4505
+    },
+    "static_average": {
+     "matching": 4731,
+     "correlated": 4120
+    },
+    "true_rates": {
+     "matching": 4682,
+     "correlated": 4057
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4369,
+     "correlated": 3856
+    },
+    "static_average": {
+     "matching": 3971,
+     "correlated": 3622
+    },
+    "true_rates": {
+     "matching": 4000,
+     "correlated": 3600
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5368,
+     "correlated": 4174
+    },
+    "static_average": {
+     "matching": 4548,
+     "correlated": 3848
+    },
+    "true_rates": {
+     "matching": 4474,
+     "correlated": 3886
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4870,
+     "correlated": 4356
+    },
+    "static_average": {
+     "matching": 3869,
+     "correlated": 3381
+    },
+    "true_rates": {
+     "matching": 3743,
+     "correlated": 3262
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3676,
+     "correlated": 3262
+    },
+    "static_average": {
+     "matching": 3647,
+     "correlated": 3277
+    },
+    "true_rates": {
+     "matching": 3479,
+     "correlated": 3075
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3496,
+     "correlated": 3106
+    },
+    "static_average": {
+     "matching": 3496,
+     "correlated": 3139
+    },
+    "true_rates": {
+     "matching": 3389,
+     "correlated": 3033
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3904,
+     "correlated": 3341
+    },
+    "static_average": {
+     "matching": 3885,
+     "correlated": 3371
+    },
+    "true_rates": {
+     "matching": 3736,
+     "correlated": 3253
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 9646,
+     "correlated": 8779
+    },
+    "static_average": {
+     "matching": 9080,
+     "correlated": 8359
+    },
+    "true_rates": {
+     "matching": 8767,
+     "correlated": 8111
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6182,
+     "correlated": 5656
+    },
+    "static_average": {
+     "matching": 6134,
+     "correlated": 5589
+    },
+    "true_rates": {
+     "matching": 5903,
+     "correlated": 5354
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8108,
+     "correlated": 7330
+    },
+    "static_average": {
+     "matching": 8074,
+     "correlated": 7306
+    },
+    "true_rates": {
+     "matching": 7787,
+     "correlated": 7014
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7935,
+     "correlated": 7208
+    },
+    "static_average": {
+     "matching": 7409,
+     "correlated": 6886
+    },
+    "true_rates": {
+     "matching": 7394,
+     "correlated": 6653
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7320,
+     "correlated": 6792
+    },
+    "static_average": {
+     "matching": 7313,
+     "correlated": 6683
+    },
+    "true_rates": {
+     "matching": 6646,
+     "correlated": 6114
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5825,
+     "correlated": 5133
+    },
+    "static_average": {
+     "matching": 5424,
+     "correlated": 4795
+    },
+    "true_rates": {
+     "matching": 5150,
+     "correlated": 4644
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7753,
+     "correlated": 7005
+    },
+    "static_average": {
+     "matching": 7544,
+     "correlated": 6805
+    },
+    "true_rates": {
+     "matching": 7148,
+     "correlated": 6486
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7330,
+     "correlated": 6728
+    },
+    "static_average": {
+     "matching": 7333,
+     "correlated": 6605
+    },
+    "true_rates": {
+     "matching": 6802,
+     "correlated": 6090
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4430,
+     "correlated": 3739
+    },
+    "static_average": {
+     "matching": 4158,
+     "correlated": 3536
+    },
+    "true_rates": {
+     "matching": 4039,
+     "correlated": 3510
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6312,
+     "correlated": 5619
+    },
+    "static_average": {
+     "matching": 6332,
+     "correlated": 5608
+    },
+    "true_rates": {
+     "matching": 5949,
+     "correlated": 5199
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3507,
+     "correlated": 3107
+    },
+    "static_average": {
+     "matching": 3519,
+     "correlated": 3089
+    },
+    "true_rates": {
+     "matching": 3291,
+     "correlated": 2917
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5575,
+     "correlated": 5033
+    },
+    "static_average": {
+     "matching": 5457,
+     "correlated": 4973
+    },
+    "true_rates": {
+     "matching": 5323,
+     "correlated": 4822
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8105,
+     "correlated": 7351
+    },
+    "static_average": {
+     "matching": 8034,
+     "correlated": 7204
+    },
+    "true_rates": {
+     "matching": 7353,
+     "correlated": 6650
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4692,
+     "correlated": 4163
+    },
+    "static_average": {
+     "matching": 4758,
+     "correlated": 4228
+    },
+    "true_rates": {
+     "matching": 4559,
+     "correlated": 3992
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4830,
+     "correlated": 4310
+    },
+    "static_average": {
+     "matching": 4838,
+     "correlated": 4245
+    },
+    "true_rates": {
+     "matching": 4796,
+     "correlated": 4246
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5827,
+     "correlated": 5103
+    },
+    "static_average": {
+     "matching": 5853,
+     "correlated": 5187
+    },
+    "true_rates": {
+     "matching": 5433,
+     "correlated": 4813
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6131,
+     "correlated": 5487
+    },
+    "static_average": {
+     "matching": 6089,
+     "correlated": 5423
+    },
+    "true_rates": {
+     "matching": 5840,
+     "correlated": 5153
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8584,
+     "correlated": 7809
+    },
+    "static_average": {
+     "matching": 8546,
+     "correlated": 7652
+    },
+    "true_rates": {
+     "matching": 8156,
+     "correlated": 7293
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7569,
+     "correlated": 6814
+    },
+    "static_average": {
+     "matching": 7537,
+     "correlated": 6670
+    },
+    "true_rates": {
+     "matching": 7105,
+     "correlated": 6364
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5656,
+     "correlated": 5123
+    },
+    "static_average": {
+     "matching": 5634,
+     "correlated": 4987
+    },
+    "true_rates": {
+     "matching": 5317,
+     "correlated": 4711
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6836,
+     "correlated": 6191
+    },
+    "static_average": {
+     "matching": 6475,
+     "correlated": 5980
+    },
+    "true_rates": {
+     "matching": 6404,
+     "correlated": 5774
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5718,
+     "correlated": 5146
+    },
+    "static_average": {
+     "matching": 5523,
+     "correlated": 5184
+    },
+    "true_rates": {
+     "matching": 5145,
+     "correlated": 4711
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3131,
+     "correlated": 2796
+    },
+    "static_average": {
+     "matching": 2974,
+     "correlated": 2586
+    },
+    "true_rates": {
+     "matching": 2743,
+     "correlated": 2436
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3060,
+     "correlated": 2765
+    },
+    "static_average": {
+     "matching": 2772,
+     "correlated": 2510
+    },
+    "true_rates": {
+     "matching": 2562,
+     "correlated": 2351
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2825,
+     "correlated": 2443
+    },
+    "static_average": {
+     "matching": 2189,
+     "correlated": 1869
+    },
+    "true_rates": {
+     "matching": 2007,
+     "correlated": 1767
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3668,
+     "correlated": 3235
+    },
+    "static_average": {
+     "matching": 3552,
+     "correlated": 3045
+    },
+    "true_rates": {
+     "matching": 3320,
+     "correlated": 2892
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4120,
+     "correlated": 3417
+    },
+    "static_average": {
+     "matching": 3415,
+     "correlated": 3021
+    },
+    "true_rates": {
+     "matching": 3206,
+     "correlated": 2883
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2187,
+     "correlated": 1987
+    },
+    "static_average": {
+     "matching": 2047,
+     "correlated": 1828
+    },
+    "true_rates": {
+     "matching": 1872,
+     "correlated": 1683
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5405,
+     "correlated": 4639
+    },
+    "static_average": {
+     "matching": 4362,
+     "correlated": 4161
+    },
+    "true_rates": {
+     "matching": 4125,
+     "correlated": 3713
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2628,
+     "correlated": 2257
+    },
+    "static_average": {
+     "matching": 2455,
+     "correlated": 2002
+    },
+    "true_rates": {
+     "matching": 2204,
+     "correlated": 1932
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4144,
+     "correlated": 3628
+    },
+    "static_average": {
+     "matching": 3697,
+     "correlated": 3354
+    },
+    "true_rates": {
+     "matching": 3511,
+     "correlated": 3186
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5280,
+     "correlated": 4737
+    },
+    "static_average": {
+     "matching": 3979,
+     "correlated": 3650
+    },
+    "true_rates": {
+     "matching": 3688,
+     "correlated": 3255
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3766,
+     "correlated": 3608
+    },
+    "static_average": {
+     "matching": 3306,
+     "correlated": 3037
+    },
+    "true_rates": {
+     "matching": 3069,
+     "correlated": 2819
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2975,
+     "correlated": 2338
+    },
+    "static_average": {
+     "matching": 2967,
+     "correlated": 2603
+    },
+    "true_rates": {
+     "matching": 2786,
+     "correlated": 2464
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4906,
+     "correlated": 4312
+    },
+    "static_average": {
+     "matching": 4404,
+     "correlated": 4136
+    },
+    "true_rates": {
+     "matching": 4029,
+     "correlated": 3596
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4455,
+     "correlated": 3987
+    },
+    "static_average": {
+     "matching": 3744,
+     "correlated": 3237
+    },
+    "true_rates": {
+     "matching": 3387,
+     "correlated": 2926
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3334,
+     "correlated": 2967
+    },
+    "static_average": {
+     "matching": 3290,
+     "correlated": 2856
+    },
+    "true_rates": {
+     "matching": 2956,
+     "correlated": 2601
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4999,
+     "correlated": 4303
+    },
+    "static_average": {
+     "matching": 4967,
+     "correlated": 4132
+    },
+    "true_rates": {
+     "matching": 4469,
+     "correlated": 3910
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5257,
+     "correlated": 4520
+    },
+    "static_average": {
+     "matching": 4924,
+     "correlated": 4304
+    },
+    "true_rates": {
+     "matching": 4795,
+     "correlated": 3990
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3583,
+     "correlated": 3104
+    },
+    "static_average": {
+     "matching": 3329,
+     "correlated": 2916
+    },
+    "true_rates": {
+     "matching": 3065,
+     "correlated": 2649
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2032,
+     "correlated": 1732
+    },
+    "static_average": {
+     "matching": 2025,
+     "correlated": 1726
+    },
+    "true_rates": {
+     "matching": 1892,
+     "correlated": 1662
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4273,
+     "correlated": 3468
+    },
+    "static_average": {
+     "matching": 4284,
+     "correlated": 3741
+    },
+    "true_rates": {
+     "matching": 4065,
+     "correlated": 3541
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4269,
+     "correlated": 3766
+    },
+    "static_average": {
+     "matching": 3462,
+     "correlated": 3129
+    },
+    "true_rates": {
+     "matching": 3253,
+     "correlated": 2940
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2307,
+     "correlated": 2003
+    },
+    "static_average": {
+     "matching": 2291,
+     "correlated": 1949
+    },
+    "true_rates": {
+     "matching": 2098,
+     "correlated": 1794
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5040,
+     "correlated": 4638
+    },
+    "static_average": {
+     "matching": 5053,
+     "correlated": 4400
+    },
+    "true_rates": {
+     "matching": 4583,
+     "correlated": 4056
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "static_average": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "true_rates": {
+     "matching": 1405,
+     "correlated": 868
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "static_average": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "true_rates": {
+     "matching": 1330,
+     "correlated": 806
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1155,
+     "correlated": 704
+    },
+    "static_average": {
+     "matching": 1155,
+     "correlated": 704
+    },
+    "true_rates": {
+     "matching": 1155,
+     "correlated": 704
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1310,
+     "correlated": 760
+    },
+    "static_average": {
+     "matching": 1310,
+     "correlated": 760
+    },
+    "true_rates": {
+     "matching": 1310,
+     "correlated": 760
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "static_average": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "true_rates": {
+     "matching": 1452,
+     "correlated": 885
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "static_average": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "true_rates": {
+     "matching": 1237,
+     "correlated": 740
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "static_average": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "true_rates": {
+     "matching": 1166,
+     "correlated": 711
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "static_average": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "true_rates": {
+     "matching": 1300,
+     "correlated": 720
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1084,
+     "correlated": 654
+    },
+    "static_average": {
+     "matching": 1084,
+     "correlated": 654
+    },
+    "true_rates": {
+     "matching": 1084,
+     "correlated": 654
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1349,
+     "correlated": 824
+    },
+    "static_average": {
+     "matching": 1349,
+     "correlated": 824
+    },
+    "true_rates": {
+     "matching": 1349,
+     "correlated": 824
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1209,
+     "correlated": 761
+    },
+    "static_average": {
+     "matching": 1209,
+     "correlated": 761
+    },
+    "true_rates": {
+     "matching": 1209,
+     "correlated": 761
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1379,
+     "correlated": 867
+    },
+    "static_average": {
+     "matching": 1379,
+     "correlated": 867
+    },
+    "true_rates": {
+     "matching": 1379,
+     "correlated": 867
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1328,
+     "correlated": 758
+    },
+    "static_average": {
+     "matching": 1328,
+     "correlated": 758
+    },
+    "true_rates": {
+     "matching": 1328,
+     "correlated": 758
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1252,
+     "correlated": 802
+    },
+    "static_average": {
+     "matching": 1252,
+     "correlated": 802
+    },
+    "true_rates": {
+     "matching": 1252,
+     "correlated": 802
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1320,
+     "correlated": 801
+    },
+    "static_average": {
+     "matching": 1320,
+     "correlated": 801
+    },
+    "true_rates": {
+     "matching": 1320,
+     "correlated": 801
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1102,
+     "correlated": 720
+    },
+    "static_average": {
+     "matching": 1102,
+     "correlated": 720
+    },
+    "true_rates": {
+     "matching": 1102,
+     "correlated": 720
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1563,
+     "correlated": 924
+    },
+    "static_average": {
+     "matching": 1563,
+     "correlated": 924
+    },
+    "true_rates": {
+     "matching": 1563,
+     "correlated": 924
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 880,
+     "correlated": 556
+    },
+    "static_average": {
+     "matching": 880,
+     "correlated": 556
+    },
+    "true_rates": {
+     "matching": 880,
+     "correlated": 556
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1417,
+     "correlated": 857
+    },
+    "static_average": {
+     "matching": 1417,
+     "correlated": 857
+    },
+    "true_rates": {
+     "matching": 1417,
+     "correlated": 857
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1044,
+     "correlated": 610
+    },
+    "static_average": {
+     "matching": 1044,
+     "correlated": 610
+    },
+    "true_rates": {
+     "matching": 1044,
+     "correlated": 610
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1476,
+     "correlated": 888
+    },
+    "static_average": {
+     "matching": 1476,
+     "correlated": 888
+    },
+    "true_rates": {
+     "matching": 1476,
+     "correlated": 888
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1043,
+     "correlated": 635
+    },
+    "static_average": {
+     "matching": 1043,
+     "correlated": 635
+    },
+    "true_rates": {
+     "matching": 1043,
+     "correlated": 635
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1298,
+     "correlated": 796
+    },
+    "static_average": {
+     "matching": 1298,
+     "correlated": 796
+    },
+    "true_rates": {
+     "matching": 1298,
+     "correlated": 796
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1264,
+     "correlated": 750
+    },
+    "static_average": {
+     "matching": 1264,
+     "correlated": 750
+    },
+    "true_rates": {
+     "matching": 1264,
+     "correlated": 750
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7001,
+     "correlated": 5057
+    },
+    "static_average": {
+     "matching": 7059,
+     "correlated": 5038
+    },
+    "true_rates": {
+     "matching": 7074,
+     "correlated": 5025
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7279,
+     "correlated": 5274
+    },
+    "static_average": {
+     "matching": 7314,
+     "correlated": 5258
+    },
+    "true_rates": {
+     "matching": 7321,
+     "correlated": 5280
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4471,
+     "correlated": 2953
+    },
+    "static_average": {
+     "matching": 4498,
+     "correlated": 2947
+    },
+    "true_rates": {
+     "matching": 4533,
+     "correlated": 3008
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6733,
+     "correlated": 4903
+    },
+    "static_average": {
+     "matching": 6788,
+     "correlated": 4853
+    },
+    "true_rates": {
+     "matching": 6849,
+     "correlated": 4884
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3923,
+     "correlated": 2643
+    },
+    "static_average": {
+     "matching": 3954,
+     "correlated": 2643
+    },
+    "true_rates": {
+     "matching": 3968,
+     "correlated": 2642
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2868,
+     "correlated": 1884
+    },
+    "static_average": {
+     "matching": 2888,
+     "correlated": 1876
+    },
+    "true_rates": {
+     "matching": 2890,
+     "correlated": 1877
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2699,
+     "correlated": 1774
+    },
+    "static_average": {
+     "matching": 2710,
+     "correlated": 1752
+    },
+    "true_rates": {
+     "matching": 2716,
+     "correlated": 1753
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5779,
+     "correlated": 4129
+    },
+    "static_average": {
+     "matching": 5806,
+     "correlated": 4117
+    },
+    "true_rates": {
+     "matching": 5830,
+     "correlated": 4116
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3053,
+     "correlated": 1957
+    },
+    "static_average": {
+     "matching": 3050,
+     "correlated": 1940
+    },
+    "true_rates": {
+     "matching": 3063,
+     "correlated": 1939
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3607,
+     "correlated": 2390
+    },
+    "static_average": {
+     "matching": 3610,
+     "correlated": 2398
+    },
+    "true_rates": {
+     "matching": 3617,
+     "correlated": 2399
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5540,
+     "correlated": 3867
+    },
+    "static_average": {
+     "matching": 5562,
+     "correlated": 3858
+    },
+    "true_rates": {
+     "matching": 5594,
+     "correlated": 3860
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4241,
+     "correlated": 2816
+    },
+    "static_average": {
+     "matching": 4249,
+     "correlated": 2829
+    },
+    "true_rates": {
+     "matching": 4251,
+     "correlated": 2815
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4236,
+     "correlated": 2915
+    },
+    "static_average": {
+     "matching": 4241,
+     "correlated": 2919
+    },
+    "true_rates": {
+     "matching": 4265,
+     "correlated": 2921
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6407,
+     "correlated": 4679
+    },
+    "static_average": {
+     "matching": 6503,
+     "correlated": 4692
+    },
+    "true_rates": {
+     "matching": 6543,
+     "correlated": 4750
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4709,
+     "correlated": 3223
+    },
+    "static_average": {
+     "matching": 4754,
+     "correlated": 3228
+    },
+    "true_rates": {
+     "matching": 4759,
+     "correlated": 3262
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3578,
+     "correlated": 2374
+    },
+    "static_average": {
+     "matching": 3611,
+     "correlated": 2385
+    },
+    "true_rates": {
+     "matching": 3608,
+     "correlated": 2396
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2735,
+     "correlated": 1737
+    },
+    "static_average": {
+     "matching": 2744,
+     "correlated": 1732
+    },
+    "true_rates": {
+     "matching": 2756,
+     "correlated": 1732
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5512,
+     "correlated": 3884
+    },
+    "static_average": {
+     "matching": 5536,
+     "correlated": 3880
+    },
+    "true_rates": {
+     "matching": 5548,
+     "correlated": 3881
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3490,
+     "correlated": 2366
+    },
+    "static_average": {
+     "matching": 3521,
+     "correlated": 2334
+    },
+    "true_rates": {
+     "matching": 3529,
+     "correlated": 2345
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5948,
+     "correlated": 4158
+    },
+    "static_average": {
+     "matching": 5988,
+     "correlated": 4177
+    },
+    "true_rates": {
+     "matching": 6017,
+     "correlated": 4165
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3441,
+     "correlated": 2205
+    },
+    "static_average": {
+     "matching": 3463,
+     "correlated": 2213
+    },
+    "true_rates": {
+     "matching": 3464,
+     "correlated": 2217
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4243,
+     "correlated": 2964
+    },
+    "static_average": {
+     "matching": 4296,
+     "correlated": 2964
+    },
+    "true_rates": {
+     "matching": 4319,
+     "correlated": 2951
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7540,
+     "correlated": 5574
+    },
+    "static_average": {
+     "matching": 7603,
+     "correlated": 5608
+    },
+    "true_rates": {
+     "matching": 7619,
+     "correlated": 5607
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3779,
+     "correlated": 2473
+    },
+    "static_average": {
+     "matching": 3799,
+     "correlated": 2484
+    },
+    "true_rates": {
+     "matching": 3803,
+     "correlated": 2484
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1735,
+     "correlated": 1187
+    },
+    "static_average": {
+     "matching": 1607,
+     "correlated": 1059
+    },
+    "true_rates": {
+     "matching": 1572,
+     "correlated": 1005
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1589,
+     "correlated": 925
+    },
+    "static_average": {
+     "matching": 1516,
+     "correlated": 874
+    },
+    "true_rates": {
+     "matching": 1488,
+     "correlated": 831
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2182,
+     "correlated": 1355
+    },
+    "static_average": {
+     "matching": 1902,
+     "correlated": 1170
+    },
+    "true_rates": {
+     "matching": 1865,
+     "correlated": 1131
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1825,
+     "correlated": 1092
+    },
+    "static_average": {
+     "matching": 1641,
+     "correlated": 970
+    },
+    "true_rates": {
+     "matching": 1554,
+     "correlated": 901
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2143,
+     "correlated": 1351
+    },
+    "static_average": {
+     "matching": 1738,
+     "correlated": 1131
+    },
+    "true_rates": {
+     "matching": 1651,
+     "correlated": 1073
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3263,
+     "correlated": 2007
+    },
+    "static_average": {
+     "matching": 2980,
+     "correlated": 1836
+    },
+    "true_rates": {
+     "matching": 2902,
+     "correlated": 1788
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1424,
+     "correlated": 951
+    },
+    "static_average": {
+     "matching": 1309,
+     "correlated": 804
+    },
+    "true_rates": {
+     "matching": 1243,
+     "correlated": 759
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2190,
+     "correlated": 1446
+    },
+    "static_average": {
+     "matching": 1940,
+     "correlated": 1216
+    },
+    "true_rates": {
+     "matching": 1889,
+     "correlated": 1168
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2029,
+     "correlated": 1339
+    },
+    "static_average": {
+     "matching": 1915,
+     "correlated": 1146
+    },
+    "true_rates": {
+     "matching": 1810,
+     "correlated": 1096
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3351,
+     "correlated": 2161
+    },
+    "static_average": {
+     "matching": 3049,
+     "correlated": 1942
+    },
+    "true_rates": {
+     "matching": 2914,
+     "correlated": 1907
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 955,
+     "correlated": 582
+    },
+    "static_average": {
+     "matching": 880,
+     "correlated": 519
+    },
+    "true_rates": {
+     "matching": 833,
+     "correlated": 492
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2101,
+     "correlated": 1289
+    },
+    "static_average": {
+     "matching": 1977,
+     "correlated": 1213
+    },
+    "true_rates": {
+     "matching": 1924,
+     "correlated": 1163
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1668,
+     "correlated": 990
+    },
+    "static_average": {
+     "matching": 1464,
+     "correlated": 843
+    },
+    "true_rates": {
+     "matching": 1393,
+     "correlated": 805
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2569,
+     "correlated": 1788
+    },
+    "static_average": {
+     "matching": 2105,
+     "correlated": 1381
+    },
+    "true_rates": {
+     "matching": 2001,
+     "correlated": 1320
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2112,
+     "correlated": 1453
+    },
+    "static_average": {
+     "matching": 1810,
+     "correlated": 1188
+    },
+    "true_rates": {
+     "matching": 1750,
+     "correlated": 1146
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4442,
+     "correlated": 2975
+    },
+    "static_average": {
+     "matching": 4176,
+     "correlated": 2685
+    },
+    "true_rates": {
+     "matching": 4056,
+     "correlated": 2633
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1386,
+     "correlated": 847
+    },
+    "static_average": {
+     "matching": 1269,
+     "correlated": 758
+    },
+    "true_rates": {
+     "matching": 1233,
+     "correlated": 741
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2352,
+     "correlated": 1484
+    },
+    "static_average": {
+     "matching": 2064,
+     "correlated": 1267
+    },
+    "true_rates": {
+     "matching": 2009,
+     "correlated": 1228
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2370,
+     "correlated": 1563
+    },
+    "static_average": {
+     "matching": 1896,
+     "correlated": 1237
+    },
+    "true_rates": {
+     "matching": 1783,
+     "correlated": 1150
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1438,
+     "correlated": 841
+    },
+    "static_average": {
+     "matching": 1268,
+     "correlated": 734
+    },
+    "true_rates": {
+     "matching": 1183,
+     "correlated": 700
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2720,
+     "correlated": 1783
+    },
+    "static_average": {
+     "matching": 2444,
+     "correlated": 1528
+    },
+    "true_rates": {
+     "matching": 2417,
+     "correlated": 1513
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1709,
+     "correlated": 1059
+    },
+    "static_average": {
+     "matching": 1597,
+     "correlated": 1029
+    },
+    "true_rates": {
+     "matching": 1556,
+     "correlated": 990
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2407,
+     "correlated": 1524
+    },
+    "static_average": {
+     "matching": 2092,
+     "correlated": 1286
+    },
+    "true_rates": {
+     "matching": 2022,
+     "correlated": 1247
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2273,
+     "correlated": 1382
+    },
+    "static_average": {
+     "matching": 1959,
+     "correlated": 1210
+    },
+    "true_rates": {
+     "matching": 1826,
+     "correlated": 1126
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3752,
+     "correlated": 2440
+    },
+    "static_average": {
+     "matching": 3641,
+     "correlated": 2346
+    },
+    "true_rates": {
+     "matching": 3517,
+     "correlated": 2250
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4263,
+     "correlated": 2834
+    },
+    "static_average": {
+     "matching": 3911,
+     "correlated": 2539
+    },
+    "true_rates": {
+     "matching": 3836,
+     "correlated": 2503
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3086,
+     "correlated": 1975
+    },
+    "static_average": {
+     "matching": 2955,
+     "correlated": 1871
+    },
+    "true_rates": {
+     "matching": 2904,
+     "correlated": 1847
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2594,
+     "correlated": 1627
+    },
+    "static_average": {
+     "matching": 2537,
+     "correlated": 1557
+    },
+    "true_rates": {
+     "matching": 2489,
+     "correlated": 1513
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2830,
+     "correlated": 1778
+    },
+    "static_average": {
+     "matching": 2784,
+     "correlated": 1772
+    },
+    "true_rates": {
+     "matching": 2760,
+     "correlated": 1751
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2641,
+     "correlated": 1666
+    },
+    "static_average": {
+     "matching": 2597,
+     "correlated": 1629
+    },
+    "true_rates": {
+     "matching": 2569,
+     "correlated": 1604
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4403,
+     "correlated": 2909
+    },
+    "static_average": {
+     "matching": 4084,
+     "correlated": 2599
+    },
+    "true_rates": {
+     "matching": 3949,
+     "correlated": 2533
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3664,
+     "correlated": 2401
+    },
+    "static_average": {
+     "matching": 3579,
+     "correlated": 2218
+    },
+    "true_rates": {
+     "matching": 3481,
+     "correlated": 2137
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3339,
+     "correlated": 2363
+    },
+    "static_average": {
+     "matching": 2927,
+     "correlated": 1923
+    },
+    "true_rates": {
+     "matching": 2913,
+     "correlated": 1857
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2259,
+     "correlated": 1495
+    },
+    "static_average": {
+     "matching": 2281,
+     "correlated": 1442
+    },
+    "true_rates": {
+     "matching": 2194,
+     "correlated": 1382
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4755,
+     "correlated": 3169
+    },
+    "static_average": {
+     "matching": 4539,
+     "correlated": 2919
+    },
+    "true_rates": {
+     "matching": 4491,
+     "correlated": 2875
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2773,
+     "correlated": 1841
+    },
+    "static_average": {
+     "matching": 2682,
+     "correlated": 1726
+    },
+    "true_rates": {
+     "matching": 2593,
+     "correlated": 1673
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2386,
+     "correlated": 1521
+    },
+    "static_average": {
+     "matching": 2328,
+     "correlated": 1493
+    },
+    "true_rates": {
+     "matching": 2280,
+     "correlated": 1487
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1955,
+     "correlated": 1221
+    },
+    "static_average": {
+     "matching": 1950,
+     "correlated": 1228
+    },
+    "true_rates": {
+     "matching": 1929,
+     "correlated": 1228
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3630,
+     "correlated": 2427
+    },
+    "static_average": {
+     "matching": 3407,
+     "correlated": 2180
+    },
+    "true_rates": {
+     "matching": 3300,
+     "correlated": 2113
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2574,
+     "correlated": 1755
+    },
+    "static_average": {
+     "matching": 2467,
+     "correlated": 1627
+    },
+    "true_rates": {
+     "matching": 2393,
+     "correlated": 1589
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3050,
+     "correlated": 2052
+    },
+    "static_average": {
+     "matching": 2826,
+     "correlated": 1834
+    },
+    "true_rates": {
+     "matching": 2718,
+     "correlated": 1723
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3132,
+     "correlated": 2054
+    },
+    "static_average": {
+     "matching": 2964,
+     "correlated": 1859
+    },
+    "true_rates": {
+     "matching": 2821,
+     "correlated": 1751
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2910,
+     "correlated": 1939
+    },
+    "static_average": {
+     "matching": 2839,
+     "correlated": 1847
+    },
+    "true_rates": {
+     "matching": 2732,
+     "correlated": 1751
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2120,
+     "correlated": 1336
+    },
+    "static_average": {
+     "matching": 2082,
+     "correlated": 1309
+    },
+    "true_rates": {
+     "matching": 2041,
+     "correlated": 1263
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4257,
+     "correlated": 2768
+    },
+    "static_average": {
+     "matching": 4078,
+     "correlated": 2557
+    },
+    "true_rates": {
+     "matching": 4000,
+     "correlated": 2504
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3915,
+     "correlated": 2739
+    },
+    "static_average": {
+     "matching": 3638,
+     "correlated": 2389
+    },
+    "true_rates": {
+     "matching": 3596,
+     "correlated": 2377
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2648,
+     "correlated": 1633
+    },
+    "static_average": {
+     "matching": 2645,
+     "correlated": 1617
+    },
+    "true_rates": {
+     "matching": 2614,
+     "correlated": 1609
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2452,
+     "correlated": 1471
+    },
+    "static_average": {
+     "matching": 2383,
+     "correlated": 1420
+    },
+    "true_rates": {
+     "matching": 2307,
+     "correlated": 1348
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6852,
+     "correlated": 5431
+    },
+    "static_average": {
+     "matching": 5992,
+     "correlated": 4432
+    },
+    "true_rates": {
+     "matching": 5781,
+     "correlated": 4232
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7603,
+     "correlated": 5632
+    },
+    "static_average": {
+     "matching": 6616,
+     "correlated": 4785
+    },
+    "true_rates": {
+     "matching": 6473,
+     "correlated": 4644
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6713,
+     "correlated": 4777
+    },
+    "static_average": {
+     "matching": 6132,
+     "correlated": 4126
+    },
+    "true_rates": {
+     "matching": 5890,
+     "correlated": 4009
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8737,
+     "correlated": 6691
+    },
+    "static_average": {
+     "matching": 7993,
+     "correlated": 5837
+    },
+    "true_rates": {
+     "matching": 7833,
+     "correlated": 5730
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5553,
+     "correlated": 4027
+    },
+    "static_average": {
+     "matching": 5136,
+     "correlated": 3571
+    },
+    "true_rates": {
+     "matching": 4991,
+     "correlated": 3432
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5864,
+     "correlated": 4056
+    },
+    "static_average": {
+     "matching": 5203,
+     "correlated": 3508
+    },
+    "true_rates": {
+     "matching": 5003,
+     "correlated": 3390
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4579,
+     "correlated": 3134
+    },
+    "static_average": {
+     "matching": 4185,
+     "correlated": 2897
+    },
+    "true_rates": {
+     "matching": 4005,
+     "correlated": 2809
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4081,
+     "correlated": 2709
+    },
+    "static_average": {
+     "matching": 3972,
+     "correlated": 2643
+    },
+    "true_rates": {
+     "matching": 3841,
+     "correlated": 2554
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6336,
+     "correlated": 4465
+    },
+    "static_average": {
+     "matching": 5954,
+     "correlated": 3901
+    },
+    "true_rates": {
+     "matching": 5844,
+     "correlated": 3815
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3641,
+     "correlated": 2382
+    },
+    "static_average": {
+     "matching": 3433,
+     "correlated": 2286
+    },
+    "true_rates": {
+     "matching": 3324,
+     "correlated": 2235
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4334,
+     "correlated": 2899
+    },
+    "static_average": {
+     "matching": 3761,
+     "correlated": 2475
+    },
+    "true_rates": {
+     "matching": 3633,
+     "correlated": 2395
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6753,
+     "correlated": 5085
+    },
+    "static_average": {
+     "matching": 5924,
+     "correlated": 4180
+    },
+    "true_rates": {
+     "matching": 5636,
+     "correlated": 3962
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5448,
+     "correlated": 3979
+    },
+    "static_average": {
+     "matching": 4835,
+     "correlated": 3343
+    },
+    "true_rates": {
+     "matching": 4654,
+     "correlated": 3211
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8338,
+     "correlated": 6325
+    },
+    "static_average": {
+     "matching": 7464,
+     "correlated": 5456
+    },
+    "true_rates": {
+     "matching": 7106,
+     "correlated": 5181
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7877,
+     "correlated": 5870
+    },
+    "static_average": {
+     "matching": 6934,
+     "correlated": 4864
+    },
+    "true_rates": {
+     "matching": 6588,
+     "correlated": 4498
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 9045,
+     "correlated": 6891
+    },
+    "static_average": {
+     "matching": 8367,
+     "correlated": 5908
+    },
+    "true_rates": {
+     "matching": 8195,
+     "correlated": 5740
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4041,
+     "correlated": 2896
+    },
+    "static_average": {
+     "matching": 3879,
+     "correlated": 2648
+    },
+    "true_rates": {
+     "matching": 3757,
+     "correlated": 2548
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8947,
+     "correlated": 6902
+    },
+    "static_average": {
+     "matching": 7353,
+     "correlated": 5418
+    },
+    "true_rates": {
+     "matching": 7058,
+     "correlated": 5178
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5795,
+     "correlated": 4186
+    },
+    "static_average": {
+     "matching": 5230,
+     "correlated": 3769
+    },
+    "true_rates": {
+     "matching": 5110,
+     "correlated": 3626
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4436,
+     "correlated": 3261
+    },
+    "static_average": {
+     "matching": 4037,
+     "correlated": 2766
+    },
+    "true_rates": {
+     "matching": 3905,
+     "correlated": 2619
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6878,
+     "correlated": 5163
+    },
+    "static_average": {
+     "matching": 6146,
+     "correlated": 4319
+    },
+    "true_rates": {
+     "matching": 6020,
+     "correlated": 4179
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5918,
+     "correlated": 3907
+    },
+    "static_average": {
+     "matching": 5500,
+     "correlated": 3646
+    },
+    "true_rates": {
+     "matching": 5396,
+     "correlated": 3618
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8910,
+     "correlated": 6582
+    },
+    "static_average": {
+     "matching": 8339,
+     "correlated": 5761
+    },
+    "true_rates": {
+     "matching": 8114,
+     "correlated": 5618
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 9022,
+     "correlated": 6437
+    },
+    "static_average": {
+     "matching": 8152,
+     "correlated": 5814
+    },
+    "true_rates": {
+     "matching": 7885,
+     "correlated": 5661
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2815,
+     "correlated": 1964
+    },
+    "static_average": {
+     "matching": 2740,
+     "correlated": 1855
+    },
+    "true_rates": {
+     "matching": 2558,
+     "correlated": 1653
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2905,
+     "correlated": 2041
+    },
+    "static_average": {
+     "matching": 2817,
+     "correlated": 1945
+    },
+    "true_rates": {
+     "matching": 2650,
+     "correlated": 1750
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3765,
+     "correlated": 2670
+    },
+    "static_average": {
+     "matching": 3751,
+     "correlated": 2565
+    },
+    "true_rates": {
+     "matching": 3448,
+     "correlated": 2372
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3623,
+     "correlated": 2570
+    },
+    "static_average": {
+     "matching": 3573,
+     "correlated": 2465
+    },
+    "true_rates": {
+     "matching": 3362,
+     "correlated": 2233
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3992,
+     "correlated": 2904
+    },
+    "static_average": {
+     "matching": 3945,
+     "correlated": 2810
+    },
+    "true_rates": {
+     "matching": 3663,
+     "correlated": 2583
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2654,
+     "correlated": 1798
+    },
+    "static_average": {
+     "matching": 2625,
+     "correlated": 1756
+    },
+    "true_rates": {
+     "matching": 2440,
+     "correlated": 1647
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2699,
+     "correlated": 1794
+    },
+    "static_average": {
+     "matching": 2674,
+     "correlated": 1736
+    },
+    "true_rates": {
+     "matching": 2537,
+     "correlated": 1640
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2490,
+     "correlated": 1670
+    },
+    "static_average": {
+     "matching": 2506,
+     "correlated": 1651
+    },
+    "true_rates": {
+     "matching": 2369,
+     "correlated": 1541
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4732,
+     "correlated": 3499
+    },
+    "static_average": {
+     "matching": 4645,
+     "correlated": 3290
+    },
+    "true_rates": {
+     "matching": 4385,
+     "correlated": 3086
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3571,
+     "correlated": 2468
+    },
+    "static_average": {
+     "matching": 3484,
+     "correlated": 2349
+    },
+    "true_rates": {
+     "matching": 3323,
+     "correlated": 2195
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2804,
+     "correlated": 1910
+    },
+    "static_average": {
+     "matching": 2780,
+     "correlated": 1875
+    },
+    "true_rates": {
+     "matching": 2588,
+     "correlated": 1715
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2147,
+     "correlated": 1433
+    },
+    "static_average": {
+     "matching": 2116,
+     "correlated": 1416
+    },
+    "true_rates": {
+     "matching": 2024,
+     "correlated": 1308
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3897,
+     "correlated": 2674
+    },
+    "static_average": {
+     "matching": 3724,
+     "correlated": 2533
+    },
+    "true_rates": {
+     "matching": 3525,
+     "correlated": 2320
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2878,
+     "correlated": 2035
+    },
+    "static_average": {
+     "matching": 2809,
+     "correlated": 1906
+    },
+    "true_rates": {
+     "matching": 2672,
+     "correlated": 1763
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2815,
+     "correlated": 1860
+    },
+    "static_average": {
+     "matching": 2778,
+     "correlated": 1817
+    },
+    "true_rates": {
+     "matching": 2621,
+     "correlated": 1700
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2336,
+     "correlated": 1600
+    },
+    "static_average": {
+     "matching": 2315,
+     "correlated": 1609
+    },
+    "true_rates": {
+     "matching": 2198,
+     "correlated": 1487
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2265,
+     "correlated": 1433
+    },
+    "static_average": {
+     "matching": 2246,
+     "correlated": 1444
+    },
+    "true_rates": {
+     "matching": 2180,
+     "correlated": 1342
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2684,
+     "correlated": 1906
+    },
+    "static_average": {
+     "matching": 2660,
+     "correlated": 1836
+    },
+    "true_rates": {
+     "matching": 2487,
+     "correlated": 1641
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3210,
+     "correlated": 2270
+    },
+    "static_average": {
+     "matching": 3136,
+     "correlated": 2181
+    },
+    "true_rates": {
+     "matching": 2991,
+     "correlated": 2032
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2323,
+     "correlated": 1534
+    },
+    "static_average": {
+     "matching": 2334,
+     "correlated": 1531
+    },
+    "true_rates": {
+     "matching": 2222,
+     "correlated": 1453
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2569,
+     "correlated": 1709
+    },
+    "static_average": {
+     "matching": 2485,
+     "correlated": 1643
+    },
+    "true_rates": {
+     "matching": 2355,
+     "correlated": 1542
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4289,
+     "correlated": 2979
+    },
+    "static_average": {
+     "matching": 3975,
+     "correlated": 2754
+    },
+    "true_rates": {
+     "matching": 3803,
+     "correlated": 2607
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5212,
+     "correlated": 3707
+    },
+    "static_average": {
+     "matching": 5079,
+     "correlated": 3538
+    },
+    "true_rates": {
+     "matching": 4708,
+     "correlated": 3303
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2148,
+     "correlated": 1485
+    },
+    "static_average": {
+     "matching": 2142,
+     "correlated": 1470
+    },
+    "true_rates": {
+     "matching": 2012,
+     "correlated": 1336
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2213,
+     "correlated": 1433
+    },
+    "static_average": {
+     "matching": 1833,
+     "correlated": 1187
+    },
+    "true_rates": {
+     "matching": 1637,
+     "correlated": 969
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3005,
+     "correlated": 2105
+    },
+    "static_average": {
+     "matching": 2516,
+     "correlated": 1669
+    },
+    "true_rates": {
+     "matching": 2221,
+     "correlated": 1402
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3240,
+     "correlated": 2118
+    },
+    "static_average": {
+     "matching": 2716,
+     "correlated": 1714
+    },
+    "true_rates": {
+     "matching": 2433,
+     "correlated": 1524
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3101,
+     "correlated": 2172
+    },
+    "static_average": {
+     "matching": 2895,
+     "correlated": 1878
+    },
+    "true_rates": {
+     "matching": 2586,
+     "correlated": 1711
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4294,
+     "correlated": 2816
+    },
+    "static_average": {
+     "matching": 3755,
+     "correlated": 2427
+    },
+    "true_rates": {
+     "matching": 3379,
+     "correlated": 2125
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3424,
+     "correlated": 2461
+    },
+    "static_average": {
+     "matching": 3175,
+     "correlated": 2231
+    },
+    "true_rates": {
+     "matching": 2746,
+     "correlated": 1890
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2598,
+     "correlated": 1671
+    },
+    "static_average": {
+     "matching": 2360,
+     "correlated": 1481
+    },
+    "true_rates": {
+     "matching": 2123,
+     "correlated": 1269
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4374,
+     "correlated": 3074
+    },
+    "static_average": {
+     "matching": 3573,
+     "correlated": 2370
+    },
+    "true_rates": {
+     "matching": 3165,
+     "correlated": 2010
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 8,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2826,
+     "correlated": 1821
+    },
+    "static_average": {
+     "matching": 2682,
+     "correlated": 1676
+    },
+    "true_rates": {
+     "matching": 2455,
+     "correlated": 1476
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 9,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5236,
+     "correlated": 3696
+    },
+    "static_average": {
+     "matching": 4772,
+     "correlated": 3137
+    },
+    "true_rates": {
+     "matching": 4292,
+     "correlated": 2758
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 10,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2396,
+     "correlated": 1433
+    },
+    "static_average": {
+     "matching": 2235,
+     "correlated": 1362
+    },
+    "true_rates": {
+     "matching": 1977,
+     "correlated": 1206
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 11,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2615,
+     "correlated": 1774
+    },
+    "static_average": {
+     "matching": 2269,
+     "correlated": 1450
+    },
+    "true_rates": {
+     "matching": 2032,
+     "correlated": 1270
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 12,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4264,
+     "correlated": 2880
+    },
+    "static_average": {
+     "matching": 3782,
+     "correlated": 2321
+    },
+    "true_rates": {
+     "matching": 3339,
+     "correlated": 2054
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 13,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2384,
+     "correlated": 1609
+    },
+    "static_average": {
+     "matching": 2220,
+     "correlated": 1449
+    },
+    "true_rates": {
+     "matching": 1997,
+     "correlated": 1269
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 14,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2961,
+     "correlated": 1946
+    },
+    "static_average": {
+     "matching": 2416,
+     "correlated": 1513
+    },
+    "true_rates": {
+     "matching": 2166,
+     "correlated": 1334
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 15,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3867,
+     "correlated": 2714
+    },
+    "static_average": {
+     "matching": 3287,
+     "correlated": 2266
+    },
+    "true_rates": {
+     "matching": 2933,
+     "correlated": 1992
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 16,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2698,
+     "correlated": 1688
+    },
+    "static_average": {
+     "matching": 2344,
+     "correlated": 1477
+    },
+    "true_rates": {
+     "matching": 2081,
+     "correlated": 1326
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 17,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4487,
+     "correlated": 3344
+    },
+    "static_average": {
+     "matching": 3849,
+     "correlated": 2596
+    },
+    "true_rates": {
+     "matching": 3408,
+     "correlated": 2219
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 18,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2506,
+     "correlated": 1656
+    },
+    "static_average": {
+     "matching": 2123,
+     "correlated": 1344
+    },
+    "true_rates": {
+     "matching": 1879,
+     "correlated": 1157
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 19,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1815,
+     "correlated": 1171
+    },
+    "static_average": {
+     "matching": 1572,
+     "correlated": 990
+    },
+    "true_rates": {
+     "matching": 1422,
+     "correlated": 848
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 20,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6292,
+     "correlated": 4370
+    },
+    "static_average": {
+     "matching": 5809,
+     "correlated": 3907
+    },
+    "true_rates": {
+     "matching": 5086,
+     "correlated": 3443
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 21,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3940,
+     "correlated": 2757
+    },
+    "static_average": {
+     "matching": 3318,
+     "correlated": 2266
+    },
+    "true_rates": {
+     "matching": 2982,
+     "correlated": 1988
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 22,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4775,
+     "correlated": 3124
+    },
+    "static_average": {
+     "matching": 4308,
+     "correlated": 2699
+    },
+    "true_rates": {
+     "matching": 3915,
+     "correlated": 2385
+    }
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 23,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3465,
+     "correlated": 2372
+    },
+    "static_average": {
+     "matching": 2867,
+     "correlated": 1842
+    },
+    "true_rates": {
+     "matching": 2487,
+     "correlated": 1528
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# Written by `python -m metis tune`. Do not edit after the test run.
+window = 3
+window_prior_sd = 0.3
+
+[filter]
+quiet_sd = 0.003
+drift_sd = 0.01
+jump_sd = 1.0
+persistence = 0.9
+stay = 0.97
+jump_prob = 0.03
+spatial = 0.6
+length = 1.2
+
+[gate]
+window = 6
+margin = 3.0
+max_nis = 8.0

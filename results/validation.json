@@ -1,0 +1,7283 @@
+{
+ "study": {
+  "root_seed": 20261224,
+  "epochs": 100,
+  "shots": 1000,
+  "base_p": 0.003,
+  "distances": [
+   3,
+   5
+  ],
+  "scenarios": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7"
+  ],
+  "primary": [
+   "S3",
+   "S4",
+   "S5",
+   "S6"
+  ],
+  "headroom_cutoff": 0.05,
+  "harm_limit": 1.02,
+  "trajectories": {
+   "headroom": 24,
+   "validation": 8,
+   "test": 24
+  }
+ },
+ "settings": {
+  "root_seed": 20261224,
+  "epochs": 100,
+  "shots": 1000,
+  "base_p": 0.003,
+  "window": 3,
+  "window_prior_sd": 0.3,
+  "filter": {
+   "quiet_sd": 0.003,
+   "drift_sd": 0.01,
+   "jump_sd": 1.0,
+   "persistence": 0.9,
+   "stay": 0.97,
+   "jump_prob": 0.03,
+   "spatial": 0.6,
+   "length": 1.2
+  },
+  "gate": {
+   "window": 6,
+   "margin": 3.0,
+   "max_nis": 8.0
+  }
+ },
+ "packages": {
+  "stim": "1.16.0",
+  "pymatching": "2.4.0",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "python": "3.11.9",
+ "seconds": 674.8,
+ "results": [
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "static_average": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "sliding_window": {
+     "matching": 2175,
+     "correlated": 1908
+    },
+    "metis_full": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "no_forecast": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "no_uncertainty": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "no_fallback": {
+     "matching": 2164,
+     "correlated": 1910
+    },
+    "no_joint": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "plain_filter": {
+     "matching": 2164,
+     "correlated": 1908
+    },
+    "true_rates": {
+     "matching": 2164,
+     "correlated": 1908
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 5.12
+   },
+   "adapting_fraction": 0.02,
+   "coverage": {
+    "forecast": 0.9941176470588234,
+    "filtered": 0.9876470588235294
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.09074371802186172,
+    "metis": 0.015552409328360767
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "static_average": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "sliding_window": {
+     "matching": 2036,
+     "correlated": 1740
+    },
+    "metis_full": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "no_forecast": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "no_uncertainty": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "no_fallback": {
+     "matching": 2025,
+     "correlated": 1718
+    },
+    "no_joint": {
+     "matching": 2023,
+     "correlated": 1721
+    },
+    "plain_filter": {
+     "matching": 2025,
+     "correlated": 1721
+    },
+    "true_rates": {
+     "matching": 2023,
+     "correlated": 1721
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 4.18
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 1.0,
+    "filtered": 0.9994117647058823
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.0962547497804337,
+    "metis": 0.015509525645440274
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "static_average": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "sliding_window": {
+     "matching": 2218,
+     "correlated": 1886
+    },
+    "metis_full": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "no_forecast": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "no_uncertainty": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "no_fallback": {
+     "matching": 2224,
+     "correlated": 1882
+    },
+    "no_joint": {
+     "matching": 2224,
+     "correlated": 1885
+    },
+    "plain_filter": {
+     "matching": 2225,
+     "correlated": 1880
+    },
+    "true_rates": {
+     "matching": 2224,
+     "correlated": 1885
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 5.26
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9958823529411766,
+    "filtered": 0.9876470588235294
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.09586727917480002,
+    "metis": 0.019616417342959203
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "static_average": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "sliding_window": {
+     "matching": 1845,
+     "correlated": 1592
+    },
+    "metis_full": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "no_forecast": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "no_uncertainty": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "no_fallback": {
+     "matching": 1835,
+     "correlated": 1587
+    },
+    "no_joint": {
+     "matching": 1833,
+     "correlated": 1583
+    },
+    "plain_filter": {
+     "matching": 1833,
+     "correlated": 1584
+    },
+    "true_rates": {
+     "matching": 1833,
+     "correlated": 1583
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 6.13
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9994117647058823,
+    "filtered": 0.9970588235294119
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.09862600575745822,
+    "metis": 0.01489220525971018
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "static_average": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "sliding_window": {
+     "matching": 2000,
+     "correlated": 1705
+    },
+    "metis_full": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "no_forecast": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "no_uncertainty": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "no_fallback": {
+     "matching": 2001,
+     "correlated": 1707
+    },
+    "no_joint": {
+     "matching": 2001,
+     "correlated": 1709
+    },
+    "plain_filter": {
+     "matching": 2000,
+     "correlated": 1710
+    },
+    "true_rates": {
+     "matching": 2001,
+     "correlated": 1709
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 5.94
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9994117647058823,
+    "filtered": 0.9964705882352942
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.09111221518761167,
+    "metis": 0.012699542293503325
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "static_average": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "sliding_window": {
+     "matching": 1558,
+     "correlated": 1329
+    },
+    "metis_full": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "no_forecast": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "no_uncertainty": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "no_fallback": {
+     "matching": 1552,
+     "correlated": 1318
+    },
+    "no_joint": {
+     "matching": 1553,
+     "correlated": 1316
+    },
+    "plain_filter": {
+     "matching": 1552,
+     "correlated": 1317
+    },
+    "true_rates": {
+     "matching": 1553,
+     "correlated": 1316
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 4.5
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 1.0,
+    "filtered": 0.9994117647058823
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.09345698073036857,
+    "metis": 0.01417171875860045
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "static_average": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "sliding_window": {
+     "matching": 1963,
+     "correlated": 1733
+    },
+    "metis_full": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "no_forecast": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "no_uncertainty": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "no_fallback": {
+     "matching": 1960,
+     "correlated": 1714
+    },
+    "no_joint": {
+     "matching": 1960,
+     "correlated": 1713
+    },
+    "plain_filter": {
+     "matching": 1959,
+     "correlated": 1716
+    },
+    "true_rates": {
+     "matching": 1960,
+     "correlated": 1713
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 5.53
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9935294117647058,
+    "filtered": 0.9864705882352942
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.09135726891270657,
+    "metis": 0.012076615834412436
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "static_average": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "sliding_window": {
+     "matching": 2028,
+     "correlated": 1729
+    },
+    "metis_full": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "no_forecast": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "no_uncertainty": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "no_fallback": {
+     "matching": 2012,
+     "correlated": 1736
+    },
+    "no_joint": {
+     "matching": 2012,
+     "correlated": 1737
+    },
+    "plain_filter": {
+     "matching": 2012,
+     "correlated": 1735
+    },
+    "true_rates": {
+     "matching": 2012,
+     "correlated": 1737
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 4.67
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 1.0,
+    "filtered": 1.0
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.0954180250658967,
+    "metis": 0.011030581581172622
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3743,
+     "correlated": 3238
+    },
+    "static_average": {
+     "matching": 3761,
+     "correlated": 3252
+    },
+    "sliding_window": {
+     "matching": 3779,
+     "correlated": 3267
+    },
+    "metis_full": {
+     "matching": 3781,
+     "correlated": 3274
+    },
+    "no_forecast": {
+     "matching": 3777,
+     "correlated": 3269
+    },
+    "no_uncertainty": {
+     "matching": 3777,
+     "correlated": 3268
+    },
+    "no_fallback": {
+     "matching": 3781,
+     "correlated": 3274
+    },
+    "no_joint": {
+     "matching": 3784,
+     "correlated": 3272
+    },
+    "plain_filter": {
+     "matching": 3778,
+     "correlated": 3269
+    },
+    "true_rates": {
+     "matching": 3758,
+     "correlated": 3253
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 14.5,
+    "track": 5.33
+   },
+   "adapting_fraction": 0.88,
+   "coverage": {
+    "forecast": 0.9529411764705881,
+    "filtered": 0.9276470588235293
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11383852826037694,
+    "metis": 0.05716753852130601
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6152,
+     "correlated": 5390
+    },
+    "static_average": {
+     "matching": 6164,
+     "correlated": 5455
+    },
+    "sliding_window": {
+     "matching": 6190,
+     "correlated": 5434
+    },
+    "metis_full": {
+     "matching": 6154,
+     "correlated": 5448
+    },
+    "no_forecast": {
+     "matching": 6149,
+     "correlated": 5450
+    },
+    "no_uncertainty": {
+     "matching": 6157,
+     "correlated": 5452
+    },
+    "no_fallback": {
+     "matching": 6150,
+     "correlated": 5446
+    },
+    "no_joint": {
+     "matching": 6157,
+     "correlated": 5442
+    },
+    "plain_filter": {
+     "matching": 6157,
+     "correlated": 5438
+    },
+    "true_rates": {
+     "matching": 6169,
+     "correlated": 5470
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 15.02,
+    "track": 5.36
+   },
+   "adapting_fraction": 0.92,
+   "coverage": {
+    "forecast": 0.9576470588235294,
+    "filtered": 0.921764705882353
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11184297543439713,
+    "metis": 0.06307719120666248
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4161,
+     "correlated": 3645
+    },
+    "static_average": {
+     "matching": 4158,
+     "correlated": 3673
+    },
+    "sliding_window": {
+     "matching": 4147,
+     "correlated": 3666
+    },
+    "metis_full": {
+     "matching": 4170,
+     "correlated": 3693
+    },
+    "no_forecast": {
+     "matching": 4168,
+     "correlated": 3691
+    },
+    "no_uncertainty": {
+     "matching": 4172,
+     "correlated": 3694
+    },
+    "no_fallback": {
+     "matching": 4170,
+     "correlated": 3694
+    },
+    "no_joint": {
+     "matching": 4173,
+     "correlated": 3679
+    },
+    "plain_filter": {
+     "matching": 4180,
+     "correlated": 3685
+    },
+    "true_rates": {
+     "matching": 4161,
+     "correlated": 3667
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 16.18,
+    "track": 5.91
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.9823529411764708,
+    "filtered": 0.9576470588235295
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11187375951670696,
+    "metis": 0.05426527309190822
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3401,
+     "correlated": 2963
+    },
+    "static_average": {
+     "matching": 3403,
+     "correlated": 2961
+    },
+    "sliding_window": {
+     "matching": 3416,
+     "correlated": 2959
+    },
+    "metis_full": {
+     "matching": 3414,
+     "correlated": 2966
+    },
+    "no_forecast": {
+     "matching": 3414,
+     "correlated": 2966
+    },
+    "no_uncertainty": {
+     "matching": 3415,
+     "correlated": 2967
+    },
+    "no_fallback": {
+     "matching": 3414,
+     "correlated": 2964
+    },
+    "no_joint": {
+     "matching": 3415,
+     "correlated": 2961
+    },
+    "plain_filter": {
+     "matching": 3415,
+     "correlated": 2960
+    },
+    "true_rates": {
+     "matching": 3403,
+     "correlated": 2957
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.33,
+    "track": 4.98
+   },
+   "adapting_fraction": 0.86,
+   "coverage": {
+    "forecast": 0.9547058823529412,
+    "filtered": 0.9252941176470588
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.10485394391138068,
+    "metis": 0.05015040808017357
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6982,
+     "correlated": 6179
+    },
+    "static_average": {
+     "matching": 6993,
+     "correlated": 6204
+    },
+    "sliding_window": {
+     "matching": 6844,
+     "correlated": 6100
+    },
+    "metis_full": {
+     "matching": 6975,
+     "correlated": 6202
+    },
+    "no_forecast": {
+     "matching": 6981,
+     "correlated": 6204
+    },
+    "no_uncertainty": {
+     "matching": 6986,
+     "correlated": 6199
+    },
+    "no_fallback": {
+     "matching": 6975,
+     "correlated": 6202
+    },
+    "no_joint": {
+     "matching": 6966,
+     "correlated": 6202
+    },
+    "plain_filter": {
+     "matching": 6975,
+     "correlated": 6198
+    },
+    "true_rates": {
+     "matching": 6991,
+     "correlated": 6188
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.59,
+    "track": 4.31
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.9570588235294117,
+    "filtered": 0.9217647058823527
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.12109971527819502,
+    "metis": 0.060066972899074506
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6818,
+     "correlated": 6123
+    },
+    "static_average": {
+     "matching": 6865,
+     "correlated": 6176
+    },
+    "sliding_window": {
+     "matching": 6773,
+     "correlated": 6113
+    },
+    "metis_full": {
+     "matching": 6823,
+     "correlated": 6155
+    },
+    "no_forecast": {
+     "matching": 6820,
+     "correlated": 6160
+    },
+    "no_uncertainty": {
+     "matching": 6815,
+     "correlated": 6155
+    },
+    "no_fallback": {
+     "matching": 6823,
+     "correlated": 6156
+    },
+    "no_joint": {
+     "matching": 6839,
+     "correlated": 6166
+    },
+    "plain_filter": {
+     "matching": 6824,
+     "correlated": 6156
+    },
+    "true_rates": {
+     "matching": 6863,
+     "correlated": 6183
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 16.32,
+    "track": 4.98
+   },
+   "adapting_fraction": 0.92,
+   "coverage": {
+    "forecast": 0.9547058823529413,
+    "filtered": 0.9176470588235296
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.12245601463681773,
+    "metis": 0.06425677515003565
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5012,
+     "correlated": 4488
+    },
+    "static_average": {
+     "matching": 5032,
+     "correlated": 4513
+    },
+    "sliding_window": {
+     "matching": 5034,
+     "correlated": 4515
+    },
+    "metis_full": {
+     "matching": 5032,
+     "correlated": 4520
+    },
+    "no_forecast": {
+     "matching": 5030,
+     "correlated": 4519
+    },
+    "no_uncertainty": {
+     "matching": 5031,
+     "correlated": 4518
+    },
+    "no_fallback": {
+     "matching": 5032,
+     "correlated": 4520
+    },
+    "no_joint": {
+     "matching": 5033,
+     "correlated": 4515
+    },
+    "plain_filter": {
+     "matching": 5033,
+     "correlated": 4513
+    },
+    "true_rates": {
+     "matching": 5029,
+     "correlated": 4516
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.93,
+    "track": 4.44
+   },
+   "adapting_fraction": 0.92,
+   "coverage": {
+    "forecast": 0.9652941176470589,
+    "filtered": 0.9376470588235294
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.10562118179036496,
+    "metis": 0.05631936565312108
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3542,
+     "correlated": 3076
+    },
+    "static_average": {
+     "matching": 3550,
+     "correlated": 3085
+    },
+    "sliding_window": {
+     "matching": 3547,
+     "correlated": 3127
+    },
+    "metis_full": {
+     "matching": 3550,
+     "correlated": 3096
+    },
+    "no_forecast": {
+     "matching": 3549,
+     "correlated": 3097
+    },
+    "no_uncertainty": {
+     "matching": 3549,
+     "correlated": 3098
+    },
+    "no_fallback": {
+     "matching": 3550,
+     "correlated": 3095
+    },
+    "no_joint": {
+     "matching": 3553,
+     "correlated": 3105
+    },
+    "plain_filter": {
+     "matching": 3550,
+     "correlated": 3099
+    },
+    "true_rates": {
+     "matching": 3549,
+     "correlated": 3096
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.2,
+    "track": 4.72
+   },
+   "adapting_fraction": 0.89,
+   "coverage": {
+    "forecast": 0.9476470588235293,
+    "filtered": 0.9188235294117646
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.10290007821817335,
+    "metis": 0.049107286882608625
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1936,
+     "correlated": 1693
+    },
+    "static_average": {
+     "matching": 1485,
+     "correlated": 1394
+    },
+    "sliding_window": {
+     "matching": 1584,
+     "correlated": 1423
+    },
+    "metis_full": {
+     "matching": 1553,
+     "correlated": 1413
+    },
+    "no_forecast": {
+     "matching": 1560,
+     "correlated": 1417
+    },
+    "no_uncertainty": {
+     "matching": 1553,
+     "correlated": 1412
+    },
+    "no_fallback": {
+     "matching": 1553,
+     "correlated": 1415
+    },
+    "no_joint": {
+     "matching": 1552,
+     "correlated": 1417
+    },
+    "plain_filter": {
+     "matching": 1555,
+     "correlated": 1420
+    },
+    "true_rates": {
+     "matching": 1541,
+     "correlated": 1408
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 10.85,
+    "track": 4.47
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.84,
+    "filtered": 0.8194117647058823
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.2696490259842951,
+    "metis": 0.12781872813414125
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4146,
+     "correlated": 3493
+    },
+    "static_average": {
+     "matching": 3963,
+     "correlated": 3564
+    },
+    "sliding_window": {
+     "matching": 3955,
+     "correlated": 3497
+    },
+    "metis_full": {
+     "matching": 3939,
+     "correlated": 3509
+    },
+    "no_forecast": {
+     "matching": 3931,
+     "correlated": 3503
+    },
+    "no_uncertainty": {
+     "matching": 3936,
+     "correlated": 3512
+    },
+    "no_fallback": {
+     "matching": 3939,
+     "correlated": 3509
+    },
+    "no_joint": {
+     "matching": 3937,
+     "correlated": 3518
+    },
+    "plain_filter": {
+     "matching": 3941,
+     "correlated": 3515
+    },
+    "true_rates": {
+     "matching": 3939,
+     "correlated": 3509
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.97,
+    "track": 4.56
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.8488235294117646,
+    "filtered": 0.8276470588235294
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.18379574082303482,
+    "metis": 0.10675309451827691
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2038,
+     "correlated": 1764
+    },
+    "static_average": {
+     "matching": 1934,
+     "correlated": 1671
+    },
+    "sliding_window": {
+     "matching": 1984,
+     "correlated": 1742
+    },
+    "metis_full": {
+     "matching": 1959,
+     "correlated": 1722
+    },
+    "no_forecast": {
+     "matching": 1960,
+     "correlated": 1723
+    },
+    "no_uncertainty": {
+     "matching": 1959,
+     "correlated": 1724
+    },
+    "no_fallback": {
+     "matching": 1959,
+     "correlated": 1720
+    },
+    "no_joint": {
+     "matching": 1964,
+     "correlated": 1716
+    },
+    "plain_filter": {
+     "matching": 1968,
+     "correlated": 1720
+    },
+    "true_rates": {
+     "matching": 1964,
+     "correlated": 1716
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 11.45,
+    "track": 4.81
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.8464705882352939,
+    "filtered": 0.8129411764705883
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.21962984417104708,
+    "metis": 0.10179243205282133
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2632,
+     "correlated": 2207
+    },
+    "static_average": {
+     "matching": 2641,
+     "correlated": 2244
+    },
+    "sliding_window": {
+     "matching": 2606,
+     "correlated": 2175
+    },
+    "metis_full": {
+     "matching": 2603,
+     "correlated": 2205
+    },
+    "no_forecast": {
+     "matching": 2600,
+     "correlated": 2202
+    },
+    "no_uncertainty": {
+     "matching": 2601,
+     "correlated": 2208
+    },
+    "no_fallback": {
+     "matching": 2603,
+     "correlated": 2205
+    },
+    "no_joint": {
+     "matching": 2605,
+     "correlated": 2213
+    },
+    "plain_filter": {
+     "matching": 2602,
+     "correlated": 2213
+    },
+    "true_rates": {
+     "matching": 2589,
+     "correlated": 2237
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 11.24,
+    "track": 4.62
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.8588235294117649,
+    "filtered": 0.833529411764706
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.15643976065715326,
+    "metis": 0.09907021664823482
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1732,
+     "correlated": 1595
+    },
+    "static_average": {
+     "matching": 1733,
+     "correlated": 1564
+    },
+    "sliding_window": {
+     "matching": 1710,
+     "correlated": 1543
+    },
+    "metis_full": {
+     "matching": 1700,
+     "correlated": 1544
+    },
+    "no_forecast": {
+     "matching": 1702,
+     "correlated": 1545
+    },
+    "no_uncertainty": {
+     "matching": 1700,
+     "correlated": 1545
+    },
+    "no_fallback": {
+     "matching": 1700,
+     "correlated": 1543
+    },
+    "no_joint": {
+     "matching": 1698,
+     "correlated": 1541
+    },
+    "plain_filter": {
+     "matching": 1701,
+     "correlated": 1543
+    },
+    "true_rates": {
+     "matching": 1716,
+     "correlated": 1531
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.43,
+    "track": 5.04
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.8105882352941174,
+    "filtered": 0.7699999999999999
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.23532270940703462,
+    "metis": 0.12822937824214106
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5395,
+     "correlated": 4739
+    },
+    "static_average": {
+     "matching": 5311,
+     "correlated": 4611
+    },
+    "sliding_window": {
+     "matching": 5226,
+     "correlated": 4582
+    },
+    "metis_full": {
+     "matching": 5213,
+     "correlated": 4577
+    },
+    "no_forecast": {
+     "matching": 5217,
+     "correlated": 4570
+    },
+    "no_uncertainty": {
+     "matching": 5211,
+     "correlated": 4575
+    },
+    "no_fallback": {
+     "matching": 5213,
+     "correlated": 4576
+    },
+    "no_joint": {
+     "matching": 5201,
+     "correlated": 4566
+    },
+    "plain_filter": {
+     "matching": 5215,
+     "correlated": 4573
+    },
+    "true_rates": {
+     "matching": 5214,
+     "correlated": 4572
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 14.9,
+    "track": 4.88
+   },
+   "adapting_fraction": 0.96,
+   "coverage": {
+    "forecast": 0.8288235294117646,
+    "filtered": 0.7870588235294117
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.17825604849818116,
+    "metis": 0.11555498723867753
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3352,
+     "correlated": 2858
+    },
+    "static_average": {
+     "matching": 3302,
+     "correlated": 2812
+    },
+    "sliding_window": {
+     "matching": 3155,
+     "correlated": 2717
+    },
+    "metis_full": {
+     "matching": 3114,
+     "correlated": 2712
+    },
+    "no_forecast": {
+     "matching": 3116,
+     "correlated": 2710
+    },
+    "no_uncertainty": {
+     "matching": 3116,
+     "correlated": 2713
+    },
+    "no_fallback": {
+     "matching": 3114,
+     "correlated": 2712
+    },
+    "no_joint": {
+     "matching": 3111,
+     "correlated": 2713
+    },
+    "plain_filter": {
+     "matching": 3105,
+     "correlated": 2713
+    },
+    "true_rates": {
+     "matching": 3108,
+     "correlated": 2696
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.31,
+    "track": 4.82
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.7911764705882354,
+    "filtered": 0.7523529411764706
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.19216934331657365,
+    "metis": 0.11102778522497547
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2178,
+     "correlated": 1969
+    },
+    "static_average": {
+     "matching": 1970,
+     "correlated": 1716
+    },
+    "sliding_window": {
+     "matching": 1952,
+     "correlated": 1683
+    },
+    "metis_full": {
+     "matching": 1919,
+     "correlated": 1659
+    },
+    "no_forecast": {
+     "matching": 1922,
+     "correlated": 1657
+    },
+    "no_uncertainty": {
+     "matching": 1919,
+     "correlated": 1658
+    },
+    "no_fallback": {
+     "matching": 1919,
+     "correlated": 1659
+    },
+    "no_joint": {
+     "matching": 1918,
+     "correlated": 1656
+    },
+    "plain_filter": {
+     "matching": 1916,
+     "correlated": 1652
+    },
+    "true_rates": {
+     "matching": 1908,
+     "correlated": 1640
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.17,
+    "track": 4.74
+   },
+   "adapting_fraction": 0.89,
+   "coverage": {
+    "forecast": 0.8000000000000002,
+    "filtered": 0.7558823529411766
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.2293083538733577,
+    "metis": 0.12959582283350055
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4540,
+     "correlated": 4200
+    },
+    "static_average": {
+     "matching": 4561,
+     "correlated": 3993
+    },
+    "sliding_window": {
+     "matching": 4485,
+     "correlated": 3986
+    },
+    "metis_full": {
+     "matching": 4489,
+     "correlated": 3955
+    },
+    "no_forecast": {
+     "matching": 4497,
+     "correlated": 3960
+    },
+    "no_uncertainty": {
+     "matching": 4486,
+     "correlated": 3959
+    },
+    "no_fallback": {
+     "matching": 4489,
+     "correlated": 3955
+    },
+    "no_joint": {
+     "matching": 4479,
+     "correlated": 3956
+    },
+    "plain_filter": {
+     "matching": 4484,
+     "correlated": 3958
+    },
+    "true_rates": {
+     "matching": 4527,
+     "correlated": 3988
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.44,
+    "track": 4.77
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.941764705882353,
+    "filtered": 0.9241176470588235
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1166933104663852,
+    "metis": 0.06353625231538707
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5537,
+     "correlated": 4733
+    },
+    "static_average": {
+     "matching": 5343,
+     "correlated": 4627
+    },
+    "sliding_window": {
+     "matching": 5110,
+     "correlated": 4462
+    },
+    "metis_full": {
+     "matching": 5100,
+     "correlated": 4462
+    },
+    "no_forecast": {
+     "matching": 5103,
+     "correlated": 4467
+    },
+    "no_uncertainty": {
+     "matching": 5096,
+     "correlated": 4461
+    },
+    "no_fallback": {
+     "matching": 5102,
+     "correlated": 4461
+    },
+    "no_joint": {
+     "matching": 5116,
+     "correlated": 4474
+    },
+    "plain_filter": {
+     "matching": 5117,
+     "correlated": 4470
+    },
+    "true_rates": {
+     "matching": 5094,
+     "correlated": 4466
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.92,
+    "track": 4.48
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.9235294117647059,
+    "filtered": 0.8817647058823529
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1044106744939131,
+    "metis": 0.07636196974230167
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6457,
+     "correlated": 5860
+    },
+    "static_average": {
+     "matching": 5959,
+     "correlated": 5401
+    },
+    "sliding_window": {
+     "matching": 5941,
+     "correlated": 5354
+    },
+    "metis_full": {
+     "matching": 5994,
+     "correlated": 5411
+    },
+    "no_forecast": {
+     "matching": 6008,
+     "correlated": 5408
+    },
+    "no_uncertainty": {
+     "matching": 5997,
+     "correlated": 5404
+    },
+    "no_fallback": {
+     "matching": 5994,
+     "correlated": 5410
+    },
+    "no_joint": {
+     "matching": 5994,
+     "correlated": 5427
+    },
+    "plain_filter": {
+     "matching": 5998,
+     "correlated": 5417
+    },
+    "true_rates": {
+     "matching": 5913,
+     "correlated": 5319
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 15.09,
+    "track": 4.42
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.9276470588235294,
+    "filtered": 0.9041176470588235
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11072482158003422,
+    "metis": 0.06417114495090674
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7146,
+     "correlated": 6387
+    },
+    "static_average": {
+     "matching": 7016,
+     "correlated": 6133
+    },
+    "sliding_window": {
+     "matching": 6633,
+     "correlated": 5895
+    },
+    "metis_full": {
+     "matching": 6637,
+     "correlated": 5928
+    },
+    "no_forecast": {
+     "matching": 6645,
+     "correlated": 5927
+    },
+    "no_uncertainty": {
+     "matching": 6635,
+     "correlated": 5930
+    },
+    "no_fallback": {
+     "matching": 6637,
+     "correlated": 5928
+    },
+    "no_joint": {
+     "matching": 6642,
+     "correlated": 5922
+    },
+    "plain_filter": {
+     "matching": 6639,
+     "correlated": 5922
+    },
+    "true_rates": {
+     "matching": 6605,
+     "correlated": 5912
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 14.72,
+    "track": 4.62
+   },
+   "adapting_fraction": 0.92,
+   "coverage": {
+    "forecast": 0.9252941176470588,
+    "filtered": 0.9
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11545808065407619,
+    "metis": 0.07758712455175111
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7710,
+     "correlated": 6982
+    },
+    "static_average": {
+     "matching": 7559,
+     "correlated": 6750
+    },
+    "sliding_window": {
+     "matching": 7276,
+     "correlated": 6568
+    },
+    "metis_full": {
+     "matching": 7246,
+     "correlated": 6597
+    },
+    "no_forecast": {
+     "matching": 7253,
+     "correlated": 6604
+    },
+    "no_uncertainty": {
+     "matching": 7245,
+     "correlated": 6598
+    },
+    "no_fallback": {
+     "matching": 7246,
+     "correlated": 6597
+    },
+    "no_joint": {
+     "matching": 7239,
+     "correlated": 6582
+    },
+    "plain_filter": {
+     "matching": 7246,
+     "correlated": 6590
+    },
+    "true_rates": {
+     "matching": 7205,
+     "correlated": 6554
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 15.93,
+    "track": 4.59
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.9423529411764704,
+    "filtered": 0.9064705882352943
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.109783460307584,
+    "metis": 0.0638132302363063
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5211,
+     "correlated": 4431
+    },
+    "static_average": {
+     "matching": 4875,
+     "correlated": 4208
+    },
+    "sliding_window": {
+     "matching": 4953,
+     "correlated": 4233
+    },
+    "metis_full": {
+     "matching": 4930,
+     "correlated": 4244
+    },
+    "no_forecast": {
+     "matching": 4929,
+     "correlated": 4243
+    },
+    "no_uncertainty": {
+     "matching": 4924,
+     "correlated": 4239
+    },
+    "no_fallback": {
+     "matching": 4930,
+     "correlated": 4246
+    },
+    "no_joint": {
+     "matching": 4940,
+     "correlated": 4245
+    },
+    "plain_filter": {
+     "matching": 4938,
+     "correlated": 4245
+    },
+    "true_rates": {
+     "matching": 4915,
+     "correlated": 4229
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.45,
+    "track": 4.34
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.9229411764705883,
+    "filtered": 0.8882352941176471
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.09864158349483863,
+    "metis": 0.06236844466027762
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8689,
+     "correlated": 7650
+    },
+    "static_average": {
+     "matching": 7653,
+     "correlated": 7174
+    },
+    "sliding_window": {
+     "matching": 7681,
+     "correlated": 6962
+    },
+    "metis_full": {
+     "matching": 7694,
+     "correlated": 6969
+    },
+    "no_forecast": {
+     "matching": 7702,
+     "correlated": 6976
+    },
+    "no_uncertainty": {
+     "matching": 7690,
+     "correlated": 6964
+    },
+    "no_fallback": {
+     "matching": 7694,
+     "correlated": 6970
+    },
+    "no_joint": {
+     "matching": 7722,
+     "correlated": 6993
+    },
+    "plain_filter": {
+     "matching": 7711,
+     "correlated": 6992
+    },
+    "true_rates": {
+     "matching": 7643,
+     "correlated": 6988
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 16.42,
+    "track": 4.32
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.8905882352941177,
+    "filtered": 0.8564705882352941
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11598443863210012,
+    "metis": 0.0725228477050883
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5913,
+     "correlated": 5219
+    },
+    "static_average": {
+     "matching": 5778,
+     "correlated": 4992
+    },
+    "sliding_window": {
+     "matching": 5487,
+     "correlated": 4808
+    },
+    "metis_full": {
+     "matching": 5519,
+     "correlated": 4850
+    },
+    "no_forecast": {
+     "matching": 5519,
+     "correlated": 4848
+    },
+    "no_uncertainty": {
+     "matching": 5518,
+     "correlated": 4848
+    },
+    "no_fallback": {
+     "matching": 5519,
+     "correlated": 4850
+    },
+    "no_joint": {
+     "matching": 5515,
+     "correlated": 4854
+    },
+    "plain_filter": {
+     "matching": 5513,
+     "correlated": 4853
+    },
+    "true_rates": {
+     "matching": 5482,
+     "correlated": 4828
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 14.74,
+    "track": 4.62
+   },
+   "adapting_fraction": 0.91,
+   "coverage": {
+    "forecast": 0.916470588235294,
+    "filtered": 0.8917647058823529
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11658630378883343,
+    "metis": 0.07510456887280319
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6356,
+     "correlated": 6026
+    },
+    "static_average": {
+     "matching": 5751,
+     "correlated": 5295
+    },
+    "sliding_window": {
+     "matching": 5529,
+     "correlated": 5027
+    },
+    "metis_full": {
+     "matching": 5765,
+     "correlated": 5314
+    },
+    "no_forecast": {
+     "matching": 5764,
+     "correlated": 5315
+    },
+    "no_uncertainty": {
+     "matching": 5717,
+     "correlated": 5240
+    },
+    "no_fallback": {
+     "matching": 5725,
+     "correlated": 5246
+    },
+    "no_joint": {
+     "matching": 5730,
+     "correlated": 5240
+    },
+    "plain_filter": {
+     "matching": 5726,
+     "correlated": 5226
+    },
+    "true_rates": {
+     "matching": 5374,
+     "correlated": 4886
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 16.02,
+    "track": 4.41
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.51,
+   "coverage": {
+    "forecast": 0.8911764705882352,
+    "filtered": 0.8682352941176468
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.15720594732115503,
+    "metis": 0.2388573000415633
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3455,
+     "correlated": 2911
+    },
+    "static_average": {
+     "matching": 3192,
+     "correlated": 2768
+    },
+    "sliding_window": {
+     "matching": 3138,
+     "correlated": 2687
+    },
+    "metis_full": {
+     "matching": 3112,
+     "correlated": 2698
+    },
+    "no_forecast": {
+     "matching": 3114,
+     "correlated": 2697
+    },
+    "no_uncertainty": {
+     "matching": 3110,
+     "correlated": 2692
+    },
+    "no_fallback": {
+     "matching": 3112,
+     "correlated": 2698
+    },
+    "no_joint": {
+     "matching": 3114,
+     "correlated": 2701
+    },
+    "plain_filter": {
+     "matching": 3113,
+     "correlated": 2696
+    },
+    "true_rates": {
+     "matching": 3092,
+     "correlated": 2679
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 11.41,
+    "track": 4.33
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.8,
+   "coverage": {
+    "forecast": 0.9576470588235294,
+    "filtered": 0.9417647058823531
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1394732841838856,
+    "metis": 0.0928269199589565
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5690,
+     "correlated": 4920
+    },
+    "static_average": {
+     "matching": 5294,
+     "correlated": 4656
+    },
+    "sliding_window": {
+     "matching": 5327,
+     "correlated": 4646
+    },
+    "metis_full": {
+     "matching": 5347,
+     "correlated": 4655
+    },
+    "no_forecast": {
+     "matching": 5346,
+     "correlated": 4655
+    },
+    "no_uncertainty": {
+     "matching": 5342,
+     "correlated": 4657
+    },
+    "no_fallback": {
+     "matching": 5347,
+     "correlated": 4654
+    },
+    "no_joint": {
+     "matching": 5352,
+     "correlated": 4670
+    },
+    "plain_filter": {
+     "matching": 5337,
+     "correlated": 4654
+    },
+    "true_rates": {
+     "matching": 5337,
+     "correlated": 4633
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.43,
+    "track": 4.51
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     1,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.72,
+   "coverage": {
+    "forecast": 0.8717647058823529,
+    "filtered": 0.8358823529411765
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1414468694656721,
+    "metis": 0.12876437269662833
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5352,
+     "correlated": 4691
+    },
+    "static_average": {
+     "matching": 4427,
+     "correlated": 4031
+    },
+    "sliding_window": {
+     "matching": 4455,
+     "correlated": 3897
+    },
+    "metis_full": {
+     "matching": 4439,
+     "correlated": 3875
+    },
+    "no_forecast": {
+     "matching": 4444,
+     "correlated": 3878
+    },
+    "no_uncertainty": {
+     "matching": 4444,
+     "correlated": 3876
+    },
+    "no_fallback": {
+     "matching": 4439,
+     "correlated": 3873
+    },
+    "no_joint": {
+     "matching": 4447,
+     "correlated": 3880
+    },
+    "plain_filter": {
+     "matching": 4450,
+     "correlated": 3880
+    },
+    "true_rates": {
+     "matching": 4413,
+     "correlated": 3852
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 14.41,
+    "track": 4.8
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     1,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.64,
+   "coverage": {
+    "forecast": 0.9370588235294117,
+    "filtered": 0.911764705882353
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.13421505555308003,
+    "metis": 0.11382133914648254
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6237,
+     "correlated": 5232
+    },
+    "static_average": {
+     "matching": 5903,
+     "correlated": 5370
+    },
+    "sliding_window": {
+     "matching": 5951,
+     "correlated": 5175
+    },
+    "metis_full": {
+     "matching": 5956,
+     "correlated": 5200
+    },
+    "no_forecast": {
+     "matching": 5952,
+     "correlated": 5194
+    },
+    "no_uncertainty": {
+     "matching": 5952,
+     "correlated": 5196
+    },
+    "no_fallback": {
+     "matching": 5957,
+     "correlated": 5202
+    },
+    "no_joint": {
+     "matching": 5958,
+     "correlated": 5197
+    },
+    "plain_filter": {
+     "matching": 5955,
+     "correlated": 5196
+    },
+    "true_rates": {
+     "matching": 5942,
+     "correlated": 5181
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.95,
+    "track": 4.74
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     1
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.58,
+   "coverage": {
+    "forecast": 0.9170588235294115,
+    "filtered": 0.8958823529411764
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1431603881133465,
+    "metis": 0.11853141979973661
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5595,
+     "correlated": 4857
+    },
+    "static_average": {
+     "matching": 5371,
+     "correlated": 4804
+    },
+    "sliding_window": {
+     "matching": 5312,
+     "correlated": 4815
+    },
+    "metis_full": {
+     "matching": 5333,
+     "correlated": 4823
+    },
+    "no_forecast": {
+     "matching": 5338,
+     "correlated": 4831
+    },
+    "no_uncertainty": {
+     "matching": 5336,
+     "correlated": 4837
+    },
+    "no_fallback": {
+     "matching": 5333,
+     "correlated": 4822
+    },
+    "no_joint": {
+     "matching": 5333,
+     "correlated": 4818
+    },
+    "plain_filter": {
+     "matching": 5335,
+     "correlated": 4817
+    },
+    "true_rates": {
+     "matching": 5293,
+     "correlated": 4778
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.75,
+    "track": 4.53
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.72,
+   "coverage": {
+    "forecast": 0.9182352941176468,
+    "filtered": 0.8858823529411763
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.14929276040767547,
+    "metis": 0.11608465975841178
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5744,
+     "correlated": 4776
+    },
+    "static_average": {
+     "matching": 5562,
+     "correlated": 4632
+    },
+    "sliding_window": {
+     "matching": 5427,
+     "correlated": 4555
+    },
+    "metis_full": {
+     "matching": 5439,
+     "correlated": 4597
+    },
+    "no_forecast": {
+     "matching": 5445,
+     "correlated": 4594
+    },
+    "no_uncertainty": {
+     "matching": 5450,
+     "correlated": 4600
+    },
+    "no_fallback": {
+     "matching": 5439,
+     "correlated": 4598
+    },
+    "no_joint": {
+     "matching": 5440,
+     "correlated": 4602
+    },
+    "plain_filter": {
+     "matching": 5441,
+     "correlated": 4593
+    },
+    "true_rates": {
+     "matching": 5438,
+     "correlated": 4595
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.43,
+    "track": 4.71
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.53,
+   "coverage": {
+    "forecast": 0.9441176470588235,
+    "filtered": 0.9252941176470588
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.14280620764087967,
+    "metis": 0.10559611262752536
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3586,
+     "correlated": 3088
+    },
+    "static_average": {
+     "matching": 3162,
+     "correlated": 2841
+    },
+    "sliding_window": {
+     "matching": 3097,
+     "correlated": 2830
+    },
+    "metis_full": {
+     "matching": 3105,
+     "correlated": 2824
+    },
+    "no_forecast": {
+     "matching": 3105,
+     "correlated": 2826
+    },
+    "no_uncertainty": {
+     "matching": 3110,
+     "correlated": 2827
+    },
+    "no_fallback": {
+     "matching": 3105,
+     "correlated": 2825
+    },
+    "no_joint": {
+     "matching": 3105,
+     "correlated": 2825
+    },
+    "plain_filter": {
+     "matching": 3103,
+     "correlated": 2827
+    },
+    "true_rates": {
+     "matching": 3106,
+     "correlated": 2828
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.86,
+    "track": 4.75
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     1
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.58,
+   "coverage": {
+    "forecast": 0.9599999999999999,
+    "filtered": 0.9470588235294118
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.12476838915968959,
+    "metis": 0.08772845354802626
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3676,
+     "correlated": 3262
+    },
+    "static_average": {
+     "matching": 3647,
+     "correlated": 3277
+    },
+    "sliding_window": {
+     "matching": 3496,
+     "correlated": 3101
+    },
+    "metis_full": {
+     "matching": 3520,
+     "correlated": 3098
+    },
+    "no_forecast": {
+     "matching": 3520,
+     "correlated": 3096
+    },
+    "no_uncertainty": {
+     "matching": 3546,
+     "correlated": 3117
+    },
+    "no_fallback": {
+     "matching": 3510,
+     "correlated": 3107
+    },
+    "no_joint": {
+     "matching": 3521,
+     "correlated": 3094
+    },
+    "plain_filter": {
+     "matching": 3509,
+     "correlated": 3099
+    },
+    "true_rates": {
+     "matching": 3479,
+     "correlated": 3075
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.94,
+    "track": 4.87
+   },
+   "adapting_fraction": 0.57,
+   "coverage": {
+    "forecast": 0.8605882352941177,
+    "filtered": 0.894705882352941
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.33792198796122475,
+    "metis": 0.2859417362539899
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3496,
+     "correlated": 3106
+    },
+    "static_average": {
+     "matching": 3496,
+     "correlated": 3139
+    },
+    "sliding_window": {
+     "matching": 3419,
+     "correlated": 3083
+    },
+    "metis_full": {
+     "matching": 3401,
+     "correlated": 3075
+    },
+    "no_forecast": {
+     "matching": 3401,
+     "correlated": 3074
+    },
+    "no_uncertainty": {
+     "matching": 3406,
+     "correlated": 3071
+    },
+    "no_fallback": {
+     "matching": 3397,
+     "correlated": 3075
+    },
+    "no_joint": {
+     "matching": 3400,
+     "correlated": 3070
+    },
+    "plain_filter": {
+     "matching": 3398,
+     "correlated": 3070
+    },
+    "true_rates": {
+     "matching": 3389,
+     "correlated": 3033
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.63,
+    "track": 4.78
+   },
+   "adapting_fraction": 0.54,
+   "coverage": {
+    "forecast": 0.85,
+    "filtered": 0.8711764705882353
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.29373750676322186,
+    "metis": 0.2510122179373132
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3904,
+     "correlated": 3341
+    },
+    "static_average": {
+     "matching": 3885,
+     "correlated": 3371
+    },
+    "sliding_window": {
+     "matching": 3757,
+     "correlated": 3276
+    },
+    "metis_full": {
+     "matching": 3771,
+     "correlated": 3317
+    },
+    "no_forecast": {
+     "matching": 3775,
+     "correlated": 3315
+    },
+    "no_uncertainty": {
+     "matching": 3780,
+     "correlated": 3317
+    },
+    "no_fallback": {
+     "matching": 3771,
+     "correlated": 3314
+    },
+    "no_joint": {
+     "matching": 3770,
+     "correlated": 3313
+    },
+    "plain_filter": {
+     "matching": 3774,
+     "correlated": 3304
+    },
+    "true_rates": {
+     "matching": 3736,
+     "correlated": 3253
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.82,
+    "track": 4.78
+   },
+   "adapting_fraction": 0.61,
+   "coverage": {
+    "forecast": 0.8811764705882351,
+    "filtered": 0.9035294117647058
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.27989385641526565,
+    "metis": 0.23910374851696253
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 9646,
+     "correlated": 8779
+    },
+    "static_average": {
+     "matching": 9080,
+     "correlated": 8359
+    },
+    "sliding_window": {
+     "matching": 8825,
+     "correlated": 8123
+    },
+    "metis_full": {
+     "matching": 8884,
+     "correlated": 8181
+    },
+    "no_forecast": {
+     "matching": 8877,
+     "correlated": 8162
+    },
+    "no_uncertainty": {
+     "matching": 8914,
+     "correlated": 8210
+    },
+    "no_fallback": {
+     "matching": 8888,
+     "correlated": 8181
+    },
+    "no_joint": {
+     "matching": 8884,
+     "correlated": 8188
+    },
+    "plain_filter": {
+     "matching": 8878,
+     "correlated": 8173
+    },
+    "true_rates": {
+     "matching": 8767,
+     "correlated": 8111
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 15.42,
+    "track": 4.34
+   },
+   "adapting_fraction": 0.68,
+   "coverage": {
+    "forecast": 0.8117647058823527,
+    "filtered": 0.8276470588235294
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.3633451900450569,
+    "metis": 0.3062404351995253
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6182,
+     "correlated": 5656
+    },
+    "static_average": {
+     "matching": 6134,
+     "correlated": 5589
+    },
+    "sliding_window": {
+     "matching": 5961,
+     "correlated": 5366
+    },
+    "metis_full": {
+     "matching": 5952,
+     "correlated": 5366
+    },
+    "no_forecast": {
+     "matching": 5952,
+     "correlated": 5368
+    },
+    "no_uncertainty": {
+     "matching": 5972,
+     "correlated": 5392
+    },
+    "no_fallback": {
+     "matching": 5950,
+     "correlated": 5364
+    },
+    "no_joint": {
+     "matching": 5942,
+     "correlated": 5350
+    },
+    "plain_filter": {
+     "matching": 5939,
+     "correlated": 5353
+    },
+    "true_rates": {
+     "matching": 5903,
+     "correlated": 5354
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 17.97,
+    "track": 5.65
+   },
+   "adapting_fraction": 0.67,
+   "coverage": {
+    "forecast": 0.8035294117647059,
+    "filtered": 0.8388235294117646
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.3427703617706898,
+    "metis": 0.2921619401363259
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8108,
+     "correlated": 7330
+    },
+    "static_average": {
+     "matching": 8074,
+     "correlated": 7306
+    },
+    "sliding_window": {
+     "matching": 7824,
+     "correlated": 7106
+    },
+    "metis_full": {
+     "matching": 7796,
+     "correlated": 7015
+    },
+    "no_forecast": {
+     "matching": 7793,
+     "correlated": 7025
+    },
+    "no_uncertainty": {
+     "matching": 7814,
+     "correlated": 7062
+    },
+    "no_fallback": {
+     "matching": 7796,
+     "correlated": 7016
+    },
+    "no_joint": {
+     "matching": 7796,
+     "correlated": 7026
+    },
+    "plain_filter": {
+     "matching": 7804,
+     "correlated": 7025
+    },
+    "true_rates": {
+     "matching": 7787,
+     "correlated": 7014
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 14.8,
+    "track": 4.55
+   },
+   "adapting_fraction": 0.61,
+   "coverage": {
+    "forecast": 0.796470588235294,
+    "filtered": 0.8270588235294117
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.39015117549863293,
+    "metis": 0.33810880572821395
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7935,
+     "correlated": 7208
+    },
+    "static_average": {
+     "matching": 7409,
+     "correlated": 6886
+    },
+    "sliding_window": {
+     "matching": 7458,
+     "correlated": 6726
+    },
+    "metis_full": {
+     "matching": 7485,
+     "correlated": 6797
+    },
+    "no_forecast": {
+     "matching": 7482,
+     "correlated": 6796
+    },
+    "no_uncertainty": {
+     "matching": 7509,
+     "correlated": 6805
+    },
+    "no_fallback": {
+     "matching": 7486,
+     "correlated": 6781
+    },
+    "no_joint": {
+     "matching": 7504,
+     "correlated": 6805
+    },
+    "plain_filter": {
+     "matching": 7500,
+     "correlated": 6782
+    },
+    "true_rates": {
+     "matching": 7394,
+     "correlated": 6653
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 18.83,
+    "track": 5.45
+   },
+   "adapting_fraction": 0.64,
+   "coverage": {
+    "forecast": 0.8264705882352937,
+    "filtered": 0.8694117647058822
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.3550739665610884,
+    "metis": 0.3039182602749408
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7320,
+     "correlated": 6792
+    },
+    "static_average": {
+     "matching": 7313,
+     "correlated": 6683
+    },
+    "sliding_window": {
+     "matching": 6909,
+     "correlated": 6305
+    },
+    "metis_full": {
+     "matching": 6843,
+     "correlated": 6292
+    },
+    "no_forecast": {
+     "matching": 6843,
+     "correlated": 6294
+    },
+    "no_uncertainty": {
+     "matching": 6890,
+     "correlated": 6337
+    },
+    "no_fallback": {
+     "matching": 6842,
+     "correlated": 6300
+    },
+    "no_joint": {
+     "matching": 6839,
+     "correlated": 6298
+    },
+    "plain_filter": {
+     "matching": 6841,
+     "correlated": 6311
+    },
+    "true_rates": {
+     "matching": 6646,
+     "correlated": 6114
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 15.34,
+    "track": 4.88
+   },
+   "adapting_fraction": 0.61,
+   "coverage": {
+    "forecast": 0.8005882352941177,
+    "filtered": 0.8305882352941176
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.41574273591811917,
+    "metis": 0.35362948491550056
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5718,
+     "correlated": 5146
+    },
+    "static_average": {
+     "matching": 5523,
+     "correlated": 5184
+    },
+    "sliding_window": {
+     "matching": 5604,
+     "correlated": 5306
+    },
+    "metis_full": {
+     "matching": 5380,
+     "correlated": 5010
+    },
+    "no_forecast": {
+     "matching": 5377,
+     "correlated": 5008
+    },
+    "no_uncertainty": {
+     "matching": 5371,
+     "correlated": 4995
+    },
+    "no_fallback": {
+     "matching": 5380,
+     "correlated": 5010
+    },
+    "no_joint": {
+     "matching": 5381,
+     "correlated": 5004
+    },
+    "plain_filter": {
+     "matching": 5374,
+     "correlated": 4990
+    },
+    "true_rates": {
+     "matching": 5145,
+     "correlated": 4711
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.59,
+    "track": 4.7
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.3264705882352941,
+    "filtered": 0.8405882352941174
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7606590375446507,
+    "metis": 0.5499747957112293
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3131,
+     "correlated": 2796
+    },
+    "static_average": {
+     "matching": 2974,
+     "correlated": 2586
+    },
+    "sliding_window": {
+     "matching": 3049,
+     "correlated": 2799
+    },
+    "metis_full": {
+     "matching": 2890,
+     "correlated": 2620
+    },
+    "no_forecast": {
+     "matching": 2892,
+     "correlated": 2623
+    },
+    "no_uncertainty": {
+     "matching": 2889,
+     "correlated": 2621
+    },
+    "no_fallback": {
+     "matching": 2890,
+     "correlated": 2620
+    },
+    "no_joint": {
+     "matching": 2872,
+     "correlated": 2628
+    },
+    "plain_filter": {
+     "matching": 2882,
+     "correlated": 2611
+    },
+    "true_rates": {
+     "matching": 2743,
+     "correlated": 2436
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.22,
+    "track": 4.73
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.39,
+    "filtered": 0.865294117647059
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7550896521154921,
+    "metis": 0.553846157244693
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3060,
+     "correlated": 2765
+    },
+    "static_average": {
+     "matching": 2772,
+     "correlated": 2510
+    },
+    "sliding_window": {
+     "matching": 2920,
+     "correlated": 2645
+    },
+    "metis_full": {
+     "matching": 2748,
+     "correlated": 2585
+    },
+    "no_forecast": {
+     "matching": 2747,
+     "correlated": 2583
+    },
+    "no_uncertainty": {
+     "matching": 2737,
+     "correlated": 2581
+    },
+    "no_fallback": {
+     "matching": 2748,
+     "correlated": 2585
+    },
+    "no_joint": {
+     "matching": 2738,
+     "correlated": 2579
+    },
+    "plain_filter": {
+     "matching": 2736,
+     "correlated": 2596
+    },
+    "true_rates": {
+     "matching": 2562,
+     "correlated": 2351
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.07,
+    "track": 4.43
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.3788235294117648,
+    "filtered": 0.8588235294117649
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7496342338144873,
+    "metis": 0.5680854804772095
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2825,
+     "correlated": 2443
+    },
+    "static_average": {
+     "matching": 2189,
+     "correlated": 1869
+    },
+    "sliding_window": {
+     "matching": 2258,
+     "correlated": 2047
+    },
+    "metis_full": {
+     "matching": 2124,
+     "correlated": 1913
+    },
+    "no_forecast": {
+     "matching": 2124,
+     "correlated": 1911
+    },
+    "no_uncertainty": {
+     "matching": 2117,
+     "correlated": 1921
+    },
+    "no_fallback": {
+     "matching": 2124,
+     "correlated": 1913
+    },
+    "no_joint": {
+     "matching": 2124,
+     "correlated": 1910
+    },
+    "plain_filter": {
+     "matching": 2112,
+     "correlated": 1899
+    },
+    "true_rates": {
+     "matching": 2007,
+     "correlated": 1767
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 12.45,
+    "track": 4.56
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.4129411764705883,
+    "filtered": 0.8676470588235293
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7333712191453747,
+    "metis": 0.5599174505171837
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3668,
+     "correlated": 3235
+    },
+    "static_average": {
+     "matching": 3552,
+     "correlated": 3045
+    },
+    "sliding_window": {
+     "matching": 3619,
+     "correlated": 3111
+    },
+    "metis_full": {
+     "matching": 3622,
+     "correlated": 3197
+    },
+    "no_forecast": {
+     "matching": 3597,
+     "correlated": 3187
+    },
+    "no_uncertainty": {
+     "matching": 3633,
+     "correlated": 3200
+    },
+    "no_fallback": {
+     "matching": 3622,
+     "correlated": 3197
+    },
+    "no_joint": {
+     "matching": 3630,
+     "correlated": 3206
+    },
+    "plain_filter": {
+     "matching": 3626,
+     "correlated": 3214
+    },
+    "true_rates": {
+     "matching": 3320,
+     "correlated": 2892
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 11.98,
+    "track": 4.39
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.34647058823529414,
+    "filtered": 0.8482352941176471
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7430100381494665,
+    "metis": 0.5759100375880122
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4120,
+     "correlated": 3417
+    },
+    "static_average": {
+     "matching": 3415,
+     "correlated": 3021
+    },
+    "sliding_window": {
+     "matching": 3659,
+     "correlated": 3200
+    },
+    "metis_full": {
+     "matching": 3521,
+     "correlated": 3157
+    },
+    "no_forecast": {
+     "matching": 3520,
+     "correlated": 3164
+    },
+    "no_uncertainty": {
+     "matching": 3532,
+     "correlated": 3169
+    },
+    "no_fallback": {
+     "matching": 3521,
+     "correlated": 3158
+    },
+    "no_joint": {
+     "matching": 3537,
+     "correlated": 3168
+    },
+    "plain_filter": {
+     "matching": 3535,
+     "correlated": 3177
+    },
+    "true_rates": {
+     "matching": 3206,
+     "correlated": 2883
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.22,
+    "track": 4.3
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.3535294117647059,
+    "filtered": 0.8388235294117646
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.75844446819614,
+    "metis": 0.5784976399603284
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2187,
+     "correlated": 1987
+    },
+    "static_average": {
+     "matching": 2047,
+     "correlated": 1828
+    },
+    "sliding_window": {
+     "matching": 2083,
+     "correlated": 1857
+    },
+    "metis_full": {
+     "matching": 1962,
+     "correlated": 1838
+    },
+    "no_forecast": {
+     "matching": 1962,
+     "correlated": 1838
+    },
+    "no_uncertainty": {
+     "matching": 1957,
+     "correlated": 1838
+    },
+    "no_fallback": {
+     "matching": 1962,
+     "correlated": 1838
+    },
+    "no_joint": {
+     "matching": 1964,
+     "correlated": 1858
+    },
+    "plain_filter": {
+     "matching": 1960,
+     "correlated": 1860
+    },
+    "true_rates": {
+     "matching": 1872,
+     "correlated": 1683
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 11.26,
+    "track": 4.45
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.3847058823529413,
+    "filtered": 0.8376470588235292
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7210348325336539,
+    "metis": 0.5683027274490692
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 3,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5405,
+     "correlated": 4639
+    },
+    "static_average": {
+     "matching": 4362,
+     "correlated": 4161
+    },
+    "sliding_window": {
+     "matching": 4663,
+     "correlated": 4245
+    },
+    "metis_full": {
+     "matching": 4336,
+     "correlated": 3964
+    },
+    "no_forecast": {
+     "matching": 4333,
+     "correlated": 3965
+    },
+    "no_uncertainty": {
+     "matching": 4345,
+     "correlated": 3964
+    },
+    "no_fallback": {
+     "matching": 4336,
+     "correlated": 3964
+    },
+    "no_joint": {
+     "matching": 4349,
+     "correlated": 3962
+    },
+    "plain_filter": {
+     "matching": 4330,
+     "correlated": 3954
+    },
+    "true_rates": {
+     "matching": 4125,
+     "correlated": 3713
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 13.97,
+    "track": 4.49
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.3047058823529411,
+    "filtered": 0.8241176470588237
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.759160744811429,
+    "metis": 0.5647789365257049
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "static_average": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "sliding_window": {
+     "matching": 1413,
+     "correlated": 877
+    },
+    "metis_full": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "no_forecast": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "no_uncertainty": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "no_fallback": {
+     "matching": 1403,
+     "correlated": 866
+    },
+    "no_joint": {
+     "matching": 1405,
+     "correlated": 868
+    },
+    "plain_filter": {
+     "matching": 1404,
+     "correlated": 865
+    },
+    "true_rates": {
+     "matching": 1405,
+     "correlated": 868
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 28.52
+   },
+   "adapting_fraction": 0.04,
+   "coverage": {
+    "forecast": 0.9969387755102042,
+    "filtered": 0.9910204081632651
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.076315979470221,
+    "metis": 0.009630890274288267
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "static_average": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "sliding_window": {
+     "matching": 1329,
+     "correlated": 809
+    },
+    "metis_full": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "no_forecast": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "no_uncertainty": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "no_fallback": {
+     "matching": 1331,
+     "correlated": 803
+    },
+    "no_joint": {
+     "matching": 1330,
+     "correlated": 806
+    },
+    "plain_filter": {
+     "matching": 1328,
+     "correlated": 804
+    },
+    "true_rates": {
+     "matching": 1330,
+     "correlated": 806
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 31.04
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9997959183673469,
+    "filtered": 0.9967346938775511
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07224716623363273,
+    "metis": 0.008733529057595146
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1155,
+     "correlated": 704
+    },
+    "static_average": {
+     "matching": 1155,
+     "correlated": 704
+    },
+    "sliding_window": {
+     "matching": 1157,
+     "correlated": 707
+    },
+    "metis_full": {
+     "matching": 1155,
+     "correlated": 704
+    },
+    "no_forecast": {
+     "matching": 1155,
+     "correlated": 704
+    },
+    "no_uncertainty": {
+     "matching": 1155,
+     "correlated": 704
+    },
+    "no_fallback": {
+     "matching": 1161,
+     "correlated": 706
+    },
+    "no_joint": {
+     "matching": 1154,
+     "correlated": 704
+    },
+    "plain_filter": {
+     "matching": 1164,
+     "correlated": 707
+    },
+    "true_rates": {
+     "matching": 1155,
+     "correlated": 704
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 30.72
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9997959183673469,
+    "filtered": 0.9977551020408163
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07352735324322593,
+    "metis": 0.009557909791019106
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1310,
+     "correlated": 760
+    },
+    "static_average": {
+     "matching": 1310,
+     "correlated": 760
+    },
+    "sliding_window": {
+     "matching": 1305,
+     "correlated": 770
+    },
+    "metis_full": {
+     "matching": 1310,
+     "correlated": 760
+    },
+    "no_forecast": {
+     "matching": 1310,
+     "correlated": 760
+    },
+    "no_uncertainty": {
+     "matching": 1310,
+     "correlated": 760
+    },
+    "no_fallback": {
+     "matching": 1313,
+     "correlated": 755
+    },
+    "no_joint": {
+     "matching": 1309,
+     "correlated": 759
+    },
+    "plain_filter": {
+     "matching": 1306,
+     "correlated": 758
+    },
+    "true_rates": {
+     "matching": 1310,
+     "correlated": 760
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 30.52
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9993877551020409,
+    "filtered": 0.9967346938775512
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07280268408246376,
+    "metis": 0.008462686313513225
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "static_average": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "sliding_window": {
+     "matching": 1459,
+     "correlated": 885
+    },
+    "metis_full": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "no_forecast": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "no_uncertainty": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "no_fallback": {
+     "matching": 1454,
+     "correlated": 886
+    },
+    "no_joint": {
+     "matching": 1452,
+     "correlated": 885
+    },
+    "plain_filter": {
+     "matching": 1453,
+     "correlated": 886
+    },
+    "true_rates": {
+     "matching": 1452,
+     "correlated": 885
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 31.53
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9985714285714284,
+    "filtered": 0.9944897959183675
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07322317362811477,
+    "metis": 0.009848689547047203
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "static_average": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "sliding_window": {
+     "matching": 1237,
+     "correlated": 744
+    },
+    "metis_full": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "no_forecast": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "no_uncertainty": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "no_fallback": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "no_joint": {
+     "matching": 1237,
+     "correlated": 740
+    },
+    "plain_filter": {
+     "matching": 1241,
+     "correlated": 740
+    },
+    "true_rates": {
+     "matching": 1237,
+     "correlated": 740
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 28.85
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.999591836734694,
+    "filtered": 0.9967346938775511
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07295641822907936,
+    "metis": 0.009412228331761002
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "static_average": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "sliding_window": {
+     "matching": 1165,
+     "correlated": 723
+    },
+    "metis_full": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "no_forecast": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "no_uncertainty": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "no_fallback": {
+     "matching": 1168,
+     "correlated": 716
+    },
+    "no_joint": {
+     "matching": 1166,
+     "correlated": 711
+    },
+    "plain_filter": {
+     "matching": 1167,
+     "correlated": 713
+    },
+    "true_rates": {
+     "matching": 1166,
+     "correlated": 711
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 28.23
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9995918367346939,
+    "filtered": 0.9985714285714287
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.0738433367789206,
+    "metis": 0.008849802840579934
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S1",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "static_average": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "sliding_window": {
+     "matching": 1295,
+     "correlated": 718
+    },
+    "metis_full": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "no_forecast": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "no_uncertainty": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "no_fallback": {
+     "matching": 1299,
+     "correlated": 720
+    },
+    "no_joint": {
+     "matching": 1300,
+     "correlated": 720
+    },
+    "plain_filter": {
+     "matching": 1300,
+     "correlated": 718
+    },
+    "true_rates": {
+     "matching": 1300,
+     "correlated": 720
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 0.0,
+    "track": 28.32
+   },
+   "adapting_fraction": 0.0,
+   "coverage": {
+    "forecast": 0.9997959183673469,
+    "filtered": 0.9979591836734695
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07254673193055641,
+    "metis": 0.008702761182896401
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7001,
+     "correlated": 5057
+    },
+    "static_average": {
+     "matching": 7059,
+     "correlated": 5038
+    },
+    "sliding_window": {
+     "matching": 7077,
+     "correlated": 5028
+    },
+    "metis_full": {
+     "matching": 7067,
+     "correlated": 5032
+    },
+    "no_forecast": {
+     "matching": 7069,
+     "correlated": 5027
+    },
+    "no_uncertainty": {
+     "matching": 7065,
+     "correlated": 5030
+    },
+    "no_fallback": {
+     "matching": 7069,
+     "correlated": 5032
+    },
+    "no_joint": {
+     "matching": 7066,
+     "correlated": 5029
+    },
+    "plain_filter": {
+     "matching": 7058,
+     "correlated": 5024
+    },
+    "true_rates": {
+     "matching": 7074,
+     "correlated": 5025
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 109.0,
+    "track": 27.99
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.9559183673469387,
+    "filtered": 0.9234693877551021
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07679495386227303,
+    "metis": 0.046013906524452954
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7279,
+     "correlated": 5274
+    },
+    "static_average": {
+     "matching": 7314,
+     "correlated": 5258
+    },
+    "sliding_window": {
+     "matching": 7339,
+     "correlated": 5251
+    },
+    "metis_full": {
+     "matching": 7326,
+     "correlated": 5297
+    },
+    "no_forecast": {
+     "matching": 7321,
+     "correlated": 5281
+    },
+    "no_uncertainty": {
+     "matching": 7321,
+     "correlated": 5290
+    },
+    "no_fallback": {
+     "matching": 7326,
+     "correlated": 5297
+    },
+    "no_joint": {
+     "matching": 7335,
+     "correlated": 5289
+    },
+    "plain_filter": {
+     "matching": 7322,
+     "correlated": 5282
+    },
+    "true_rates": {
+     "matching": 7321,
+     "correlated": 5280
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 107.17,
+    "track": 28.0
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.9510204081632654,
+    "filtered": 0.9144897959183673
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07762934496365241,
+    "metis": 0.04670330670979398
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4471,
+     "correlated": 2953
+    },
+    "static_average": {
+     "matching": 4498,
+     "correlated": 2947
+    },
+    "sliding_window": {
+     "matching": 4526,
+     "correlated": 3004
+    },
+    "metis_full": {
+     "matching": 4532,
+     "correlated": 3013
+    },
+    "no_forecast": {
+     "matching": 4527,
+     "correlated": 3012
+    },
+    "no_uncertainty": {
+     "matching": 4529,
+     "correlated": 3021
+    },
+    "no_fallback": {
+     "matching": 4531,
+     "correlated": 3013
+    },
+    "no_joint": {
+     "matching": 4534,
+     "correlated": 3020
+    },
+    "plain_filter": {
+     "matching": 4530,
+     "correlated": 3019
+    },
+    "true_rates": {
+     "matching": 4533,
+     "correlated": 3008
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 97.53,
+    "track": 27.57
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.9585714285714286,
+    "filtered": 0.9314285714285713
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07703913318662721,
+    "metis": 0.044937275621092315
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6733,
+     "correlated": 4903
+    },
+    "static_average": {
+     "matching": 6788,
+     "correlated": 4853
+    },
+    "sliding_window": {
+     "matching": 6864,
+     "correlated": 4879
+    },
+    "metis_full": {
+     "matching": 6851,
+     "correlated": 4882
+    },
+    "no_forecast": {
+     "matching": 6839,
+     "correlated": 4890
+    },
+    "no_uncertainty": {
+     "matching": 6844,
+     "correlated": 4895
+    },
+    "no_fallback": {
+     "matching": 6851,
+     "correlated": 4882
+    },
+    "no_joint": {
+     "matching": 6859,
+     "correlated": 4883
+    },
+    "plain_filter": {
+     "matching": 6845,
+     "correlated": 4893
+    },
+    "true_rates": {
+     "matching": 6849,
+     "correlated": 4884
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 110.46,
+    "track": 27.16
+   },
+   "adapting_fraction": 0.96,
+   "coverage": {
+    "forecast": 0.9542857142857143,
+    "filtered": 0.919387755102041
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.08303467712982135,
+    "metis": 0.04931186342482922
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3923,
+     "correlated": 2643
+    },
+    "static_average": {
+     "matching": 3954,
+     "correlated": 2643
+    },
+    "sliding_window": {
+     "matching": 3980,
+     "correlated": 2656
+    },
+    "metis_full": {
+     "matching": 3987,
+     "correlated": 2643
+    },
+    "no_forecast": {
+     "matching": 3984,
+     "correlated": 2639
+    },
+    "no_uncertainty": {
+     "matching": 3981,
+     "correlated": 2638
+    },
+    "no_fallback": {
+     "matching": 3987,
+     "correlated": 2643
+    },
+    "no_joint": {
+     "matching": 3986,
+     "correlated": 2640
+    },
+    "plain_filter": {
+     "matching": 3986,
+     "correlated": 2636
+    },
+    "true_rates": {
+     "matching": 3968,
+     "correlated": 2642
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 96.64,
+    "track": 28.04
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.9646938775510203,
+    "filtered": 0.9426530612244898
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07608454903720012,
+    "metis": 0.04273724806317696
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2868,
+     "correlated": 1884
+    },
+    "static_average": {
+     "matching": 2888,
+     "correlated": 1876
+    },
+    "sliding_window": {
+     "matching": 2882,
+     "correlated": 1865
+    },
+    "metis_full": {
+     "matching": 2895,
+     "correlated": 1869
+    },
+    "no_forecast": {
+     "matching": 2896,
+     "correlated": 1878
+    },
+    "no_uncertainty": {
+     "matching": 2893,
+     "correlated": 1873
+    },
+    "no_fallback": {
+     "matching": 2895,
+     "correlated": 1868
+    },
+    "no_joint": {
+     "matching": 2898,
+     "correlated": 1875
+    },
+    "plain_filter": {
+     "matching": 2897,
+     "correlated": 1880
+    },
+    "true_rates": {
+     "matching": 2890,
+     "correlated": 1877
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 92.26,
+    "track": 29.41
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.9710204081632652,
+    "filtered": 0.9485714285714285
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07597845068523466,
+    "metis": 0.03836377998129588
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2699,
+     "correlated": 1774
+    },
+    "static_average": {
+     "matching": 2710,
+     "correlated": 1752
+    },
+    "sliding_window": {
+     "matching": 2714,
+     "correlated": 1746
+    },
+    "metis_full": {
+     "matching": 2712,
+     "correlated": 1741
+    },
+    "no_forecast": {
+     "matching": 2712,
+     "correlated": 1740
+    },
+    "no_uncertainty": {
+     "matching": 2710,
+     "correlated": 1740
+    },
+    "no_fallback": {
+     "matching": 2712,
+     "correlated": 1741
+    },
+    "no_joint": {
+     "matching": 2718,
+     "correlated": 1740
+    },
+    "plain_filter": {
+     "matching": 2716,
+     "correlated": 1743
+    },
+    "true_rates": {
+     "matching": 2716,
+     "correlated": 1753
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 91.27,
+    "track": 28.6
+   },
+   "adapting_fraction": 0.96,
+   "coverage": {
+    "forecast": 0.9689795918367347,
+    "filtered": 0.9534693877551019
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07406405087439512,
+    "metis": 0.03284215257382817
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S2",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5779,
+     "correlated": 4129
+    },
+    "static_average": {
+     "matching": 5806,
+     "correlated": 4117
+    },
+    "sliding_window": {
+     "matching": 5817,
+     "correlated": 4138
+    },
+    "metis_full": {
+     "matching": 5845,
+     "correlated": 4132
+    },
+    "no_forecast": {
+     "matching": 5835,
+     "correlated": 4124
+    },
+    "no_uncertainty": {
+     "matching": 5840,
+     "correlated": 4128
+    },
+    "no_fallback": {
+     "matching": 5845,
+     "correlated": 4132
+    },
+    "no_joint": {
+     "matching": 5846,
+     "correlated": 4141
+    },
+    "plain_filter": {
+     "matching": 5843,
+     "correlated": 4139
+    },
+    "true_rates": {
+     "matching": 5830,
+     "correlated": 4116
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 105.46,
+    "track": 28.9
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.9593877551020408,
+    "filtered": 0.923469387755102
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.08036043863663404,
+    "metis": 0.04642191282512281
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1735,
+     "correlated": 1187
+    },
+    "static_average": {
+     "matching": 1607,
+     "correlated": 1059
+    },
+    "sliding_window": {
+     "matching": 1589,
+     "correlated": 1011
+    },
+    "metis_full": {
+     "matching": 1570,
+     "correlated": 1012
+    },
+    "no_forecast": {
+     "matching": 1571,
+     "correlated": 1008
+    },
+    "no_uncertainty": {
+     "matching": 1570,
+     "correlated": 1012
+    },
+    "no_fallback": {
+     "matching": 1570,
+     "correlated": 1011
+    },
+    "no_joint": {
+     "matching": 1578,
+     "correlated": 1015
+    },
+    "plain_filter": {
+     "matching": 1580,
+     "correlated": 1009
+    },
+    "true_rates": {
+     "matching": 1572,
+     "correlated": 1005
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 79.27,
+    "track": 25.95
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.8430612244897959,
+    "filtered": 0.8110204081632653
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.12533096331922788,
+    "metis": 0.08220320833918299
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1589,
+     "correlated": 925
+    },
+    "static_average": {
+     "matching": 1516,
+     "correlated": 874
+    },
+    "sliding_window": {
+     "matching": 1473,
+     "correlated": 819
+    },
+    "metis_full": {
+     "matching": 1479,
+     "correlated": 833
+    },
+    "no_forecast": {
+     "matching": 1478,
+     "correlated": 833
+    },
+    "no_uncertainty": {
+     "matching": 1481,
+     "correlated": 834
+    },
+    "no_fallback": {
+     "matching": 1479,
+     "correlated": 833
+    },
+    "no_joint": {
+     "matching": 1482,
+     "correlated": 836
+    },
+    "plain_filter": {
+     "matching": 1483,
+     "correlated": 838
+    },
+    "true_rates": {
+     "matching": 1488,
+     "correlated": 831
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 73.94,
+    "track": 26.33
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.8614285714285714,
+    "filtered": 0.8357142857142857
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.13324377612706795,
+    "metis": 0.07560210791869831
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2182,
+     "correlated": 1355
+    },
+    "static_average": {
+     "matching": 1902,
+     "correlated": 1170
+    },
+    "sliding_window": {
+     "matching": 1880,
+     "correlated": 1134
+    },
+    "metis_full": {
+     "matching": 1873,
+     "correlated": 1137
+    },
+    "no_forecast": {
+     "matching": 1870,
+     "correlated": 1141
+    },
+    "no_uncertainty": {
+     "matching": 1872,
+     "correlated": 1139
+    },
+    "no_fallback": {
+     "matching": 1872,
+     "correlated": 1137
+    },
+    "no_joint": {
+     "matching": 1867,
+     "correlated": 1135
+    },
+    "plain_filter": {
+     "matching": 1866,
+     "correlated": 1141
+    },
+    "true_rates": {
+     "matching": 1865,
+     "correlated": 1131
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 89.54,
+    "track": 27.66
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.8453061224489795,
+    "filtered": 0.8069387755102041
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1286657682552368,
+    "metis": 0.08148331335704063
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1825,
+     "correlated": 1092
+    },
+    "static_average": {
+     "matching": 1641,
+     "correlated": 970
+    },
+    "sliding_window": {
+     "matching": 1558,
+     "correlated": 920
+    },
+    "metis_full": {
+     "matching": 1576,
+     "correlated": 901
+    },
+    "no_forecast": {
+     "matching": 1578,
+     "correlated": 905
+    },
+    "no_uncertainty": {
+     "matching": 1576,
+     "correlated": 905
+    },
+    "no_fallback": {
+     "matching": 1576,
+     "correlated": 901
+    },
+    "no_joint": {
+     "matching": 1569,
+     "correlated": 896
+    },
+    "plain_filter": {
+     "matching": 1570,
+     "correlated": 905
+    },
+    "true_rates": {
+     "matching": 1554,
+     "correlated": 901
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 77.27,
+    "track": 26.01
+   },
+   "adapting_fraction": 0.93,
+   "coverage": {
+    "forecast": 0.8161224489795917,
+    "filtered": 0.7810204081632653
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.17390781089275437,
+    "metis": 0.09839804316176412
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2143,
+     "correlated": 1351
+    },
+    "static_average": {
+     "matching": 1738,
+     "correlated": 1131
+    },
+    "sliding_window": {
+     "matching": 1680,
+     "correlated": 1076
+    },
+    "metis_full": {
+     "matching": 1672,
+     "correlated": 1075
+    },
+    "no_forecast": {
+     "matching": 1673,
+     "correlated": 1079
+    },
+    "no_uncertainty": {
+     "matching": 1670,
+     "correlated": 1074
+    },
+    "no_fallback": {
+     "matching": 1671,
+     "correlated": 1076
+    },
+    "no_joint": {
+     "matching": 1666,
+     "correlated": 1069
+    },
+    "plain_filter": {
+     "matching": 1667,
+     "correlated": 1073
+    },
+    "true_rates": {
+     "matching": 1651,
+     "correlated": 1073
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 88.33,
+    "track": 28.08
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.8212244897959182,
+    "filtered": 0.7906122448979592
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.13747172472569053,
+    "metis": 0.0897308638544788
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3263,
+     "correlated": 2007
+    },
+    "static_average": {
+     "matching": 2980,
+     "correlated": 1836
+    },
+    "sliding_window": {
+     "matching": 2922,
+     "correlated": 1777
+    },
+    "metis_full": {
+     "matching": 2909,
+     "correlated": 1778
+    },
+    "no_forecast": {
+     "matching": 2907,
+     "correlated": 1771
+    },
+    "no_uncertainty": {
+     "matching": 2911,
+     "correlated": 1778
+    },
+    "no_fallback": {
+     "matching": 2908,
+     "correlated": 1777
+    },
+    "no_joint": {
+     "matching": 2913,
+     "correlated": 1779
+    },
+    "plain_filter": {
+     "matching": 2913,
+     "correlated": 1776
+    },
+    "true_rates": {
+     "matching": 2902,
+     "correlated": 1788
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 90.16,
+    "track": 26.83
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.8442857142857142,
+    "filtered": 0.8069387755102041
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.13534804843863496,
+    "metis": 0.0887563554737951
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 1424,
+     "correlated": 951
+    },
+    "static_average": {
+     "matching": 1309,
+     "correlated": 804
+    },
+    "sliding_window": {
+     "matching": 1223,
+     "correlated": 763
+    },
+    "metis_full": {
+     "matching": 1242,
+     "correlated": 771
+    },
+    "no_forecast": {
+     "matching": 1241,
+     "correlated": 769
+    },
+    "no_uncertainty": {
+     "matching": 1241,
+     "correlated": 774
+    },
+    "no_fallback": {
+     "matching": 1240,
+     "correlated": 770
+    },
+    "no_joint": {
+     "matching": 1240,
+     "correlated": 767
+    },
+    "plain_filter": {
+     "matching": 1238,
+     "correlated": 766
+    },
+    "true_rates": {
+     "matching": 1243,
+     "correlated": 759
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 83.85,
+    "track": 27.4
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.8430612244897959,
+    "filtered": 0.8085714285714286
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1353022317491321,
+    "metis": 0.08641924460409539
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S3",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2190,
+     "correlated": 1446
+    },
+    "static_average": {
+     "matching": 1940,
+     "correlated": 1216
+    },
+    "sliding_window": {
+     "matching": 1898,
+     "correlated": 1176
+    },
+    "metis_full": {
+     "matching": 1892,
+     "correlated": 1181
+    },
+    "no_forecast": {
+     "matching": 1895,
+     "correlated": 1178
+    },
+    "no_uncertainty": {
+     "matching": 1887,
+     "correlated": 1180
+    },
+    "no_fallback": {
+     "matching": 1892,
+     "correlated": 1180
+    },
+    "no_joint": {
+     "matching": 1898,
+     "correlated": 1179
+    },
+    "plain_filter": {
+     "matching": 1891,
+     "correlated": 1180
+    },
+    "true_rates": {
+     "matching": 1889,
+     "correlated": 1168
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 85.95,
+    "track": 27.93
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.8644897959183675,
+    "filtered": 0.8253061224489794
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11842434935269887,
+    "metis": 0.08135254870114161
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3752,
+     "correlated": 2440
+    },
+    "static_average": {
+     "matching": 3641,
+     "correlated": 2346
+    },
+    "sliding_window": {
+     "matching": 3534,
+     "correlated": 2249
+    },
+    "metis_full": {
+     "matching": 3536,
+     "correlated": 2249
+    },
+    "no_forecast": {
+     "matching": 3536,
+     "correlated": 2253
+    },
+    "no_uncertainty": {
+     "matching": 3535,
+     "correlated": 2252
+    },
+    "no_fallback": {
+     "matching": 3536,
+     "correlated": 2249
+    },
+    "no_joint": {
+     "matching": 3522,
+     "correlated": 2245
+    },
+    "plain_filter": {
+     "matching": 3523,
+     "correlated": 2236
+    },
+    "true_rates": {
+     "matching": 3517,
+     "correlated": 2250
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 96.23,
+    "track": 26.37
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.943877551020408,
+    "filtered": 0.9197959183673471
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07960891567863082,
+    "metis": 0.05751986217151569
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4263,
+     "correlated": 2834
+    },
+    "static_average": {
+     "matching": 3911,
+     "correlated": 2539
+    },
+    "sliding_window": {
+     "matching": 3859,
+     "correlated": 2508
+    },
+    "metis_full": {
+     "matching": 3831,
+     "correlated": 2501
+    },
+    "no_forecast": {
+     "matching": 3834,
+     "correlated": 2501
+    },
+    "no_uncertainty": {
+     "matching": 3830,
+     "correlated": 2497
+    },
+    "no_fallback": {
+     "matching": 3832,
+     "correlated": 2501
+    },
+    "no_joint": {
+     "matching": 3829,
+     "correlated": 2489
+    },
+    "plain_filter": {
+     "matching": 3835,
+     "correlated": 2494
+    },
+    "true_rates": {
+     "matching": 3836,
+     "correlated": 2503
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 102.47,
+    "track": 25.99
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.956734693877551,
+    "filtered": 0.9220408163265306
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07858629828153497,
+    "metis": 0.05399420843370034
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3086,
+     "correlated": 1975
+    },
+    "static_average": {
+     "matching": 2955,
+     "correlated": 1871
+    },
+    "sliding_window": {
+     "matching": 2907,
+     "correlated": 1848
+    },
+    "metis_full": {
+     "matching": 2907,
+     "correlated": 1843
+    },
+    "no_forecast": {
+     "matching": 2906,
+     "correlated": 1847
+    },
+    "no_uncertainty": {
+     "matching": 2904,
+     "correlated": 1848
+    },
+    "no_fallback": {
+     "matching": 2907,
+     "correlated": 1843
+    },
+    "no_joint": {
+     "matching": 2907,
+     "correlated": 1855
+    },
+    "plain_filter": {
+     "matching": 2906,
+     "correlated": 1846
+    },
+    "true_rates": {
+     "matching": 2904,
+     "correlated": 1847
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 88.52,
+    "track": 26.82
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.9587755102040815,
+    "filtered": 0.9326530612244899
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07523863534210817,
+    "metis": 0.04998980007077896
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2594,
+     "correlated": 1627
+    },
+    "static_average": {
+     "matching": 2537,
+     "correlated": 1557
+    },
+    "sliding_window": {
+     "matching": 2494,
+     "correlated": 1521
+    },
+    "metis_full": {
+     "matching": 2489,
+     "correlated": 1521
+    },
+    "no_forecast": {
+     "matching": 2488,
+     "correlated": 1517
+    },
+    "no_uncertainty": {
+     "matching": 2489,
+     "correlated": 1520
+    },
+    "no_fallback": {
+     "matching": 2489,
+     "correlated": 1520
+    },
+    "no_joint": {
+     "matching": 2493,
+     "correlated": 1522
+    },
+    "plain_filter": {
+     "matching": 2495,
+     "correlated": 1522
+    },
+    "true_rates": {
+     "matching": 2489,
+     "correlated": 1513
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 86.51,
+    "track": 27.61
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.9485714285714286,
+    "filtered": 0.9187755102040817
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07944832677105643,
+    "metis": 0.05861148643759425
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2830,
+     "correlated": 1778
+    },
+    "static_average": {
+     "matching": 2784,
+     "correlated": 1772
+    },
+    "sliding_window": {
+     "matching": 2755,
+     "correlated": 1747
+    },
+    "metis_full": {
+     "matching": 2759,
+     "correlated": 1743
+    },
+    "no_forecast": {
+     "matching": 2759,
+     "correlated": 1736
+    },
+    "no_uncertainty": {
+     "matching": 2760,
+     "correlated": 1740
+    },
+    "no_fallback": {
+     "matching": 2759,
+     "correlated": 1744
+    },
+    "no_joint": {
+     "matching": 2759,
+     "correlated": 1746
+    },
+    "plain_filter": {
+     "matching": 2755,
+     "correlated": 1740
+    },
+    "true_rates": {
+     "matching": 2760,
+     "correlated": 1751
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 84.27,
+    "track": 25.29
+   },
+   "adapting_fraction": 0.95,
+   "coverage": {
+    "forecast": 0.959591836734694,
+    "filtered": 0.9359183673469386
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07554207331641549,
+    "metis": 0.04586119800544824
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2641,
+     "correlated": 1666
+    },
+    "static_average": {
+     "matching": 2597,
+     "correlated": 1629
+    },
+    "sliding_window": {
+     "matching": 2565,
+     "correlated": 1606
+    },
+    "metis_full": {
+     "matching": 2576,
+     "correlated": 1610
+    },
+    "no_forecast": {
+     "matching": 2567,
+     "correlated": 1607
+    },
+    "no_uncertainty": {
+     "matching": 2570,
+     "correlated": 1611
+    },
+    "no_fallback": {
+     "matching": 2576,
+     "correlated": 1610
+    },
+    "no_joint": {
+     "matching": 2567,
+     "correlated": 1610
+    },
+    "plain_filter": {
+     "matching": 2564,
+     "correlated": 1611
+    },
+    "true_rates": {
+     "matching": 2569,
+     "correlated": 1604
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 78.48,
+    "track": 23.88
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.9465306122448979,
+    "filtered": 0.9165306122448977
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07635276521518648,
+    "metis": 0.05337336345549411
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4403,
+     "correlated": 2909
+    },
+    "static_average": {
+     "matching": 4084,
+     "correlated": 2599
+    },
+    "sliding_window": {
+     "matching": 3966,
+     "correlated": 2550
+    },
+    "metis_full": {
+     "matching": 3959,
+     "correlated": 2537
+    },
+    "no_forecast": {
+     "matching": 3961,
+     "correlated": 2553
+    },
+    "no_uncertainty": {
+     "matching": 3954,
+     "correlated": 2537
+    },
+    "no_fallback": {
+     "matching": 3959,
+     "correlated": 2537
+    },
+    "no_joint": {
+     "matching": 3953,
+     "correlated": 2534
+    },
+    "plain_filter": {
+     "matching": 3958,
+     "correlated": 2545
+    },
+    "true_rates": {
+     "matching": 3949,
+     "correlated": 2533
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 87.54,
+    "track": 24.28
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.9483673469387758,
+    "filtered": 0.9116326530612245
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.08305522453945088,
+    "metis": 0.05629869695543101
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S4",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3664,
+     "correlated": 2401
+    },
+    "static_average": {
+     "matching": 3579,
+     "correlated": 2218
+    },
+    "sliding_window": {
+     "matching": 3487,
+     "correlated": 2134
+    },
+    "metis_full": {
+     "matching": 3494,
+     "correlated": 2128
+    },
+    "no_forecast": {
+     "matching": 3494,
+     "correlated": 2132
+    },
+    "no_uncertainty": {
+     "matching": 3497,
+     "correlated": 2133
+    },
+    "no_fallback": {
+     "matching": 3496,
+     "correlated": 2127
+    },
+    "no_joint": {
+     "matching": 3496,
+     "correlated": 2131
+    },
+    "plain_filter": {
+     "matching": 3497,
+     "correlated": 2139
+    },
+    "true_rates": {
+     "matching": 3481,
+     "correlated": 2137
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 84.89,
+    "track": 25.31
+   },
+   "adapting_fraction": 0.94,
+   "coverage": {
+    "forecast": 0.9583673469387755,
+    "filtered": 0.9279591836734694
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.07753589802365889,
+    "metis": 0.054142616980258365
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6852,
+     "correlated": 5431
+    },
+    "static_average": {
+     "matching": 5992,
+     "correlated": 4432
+    },
+    "sliding_window": {
+     "matching": 5827,
+     "correlated": 4258
+    },
+    "metis_full": {
+     "matching": 5797,
+     "correlated": 4250
+    },
+    "no_forecast": {
+     "matching": 5792,
+     "correlated": 4251
+    },
+    "no_uncertainty": {
+     "matching": 5791,
+     "correlated": 4251
+    },
+    "no_fallback": {
+     "matching": 5799,
+     "correlated": 4249
+    },
+    "no_joint": {
+     "matching": 5788,
+     "correlated": 4267
+    },
+    "plain_filter": {
+     "matching": 5779,
+     "correlated": 4262
+    },
+    "true_rates": {
+     "matching": 5781,
+     "correlated": 4232
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 101.65,
+    "track": 25.68
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.55,
+   "coverage": {
+    "forecast": 0.9453061224489795,
+    "filtered": 0.9240816326530613
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.13249846215623096,
+    "metis": 0.10870828179579141
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 7603,
+     "correlated": 5632
+    },
+    "static_average": {
+     "matching": 6616,
+     "correlated": 4785
+    },
+    "sliding_window": {
+     "matching": 6494,
+     "correlated": 4686
+    },
+    "metis_full": {
+     "matching": 6505,
+     "correlated": 4697
+    },
+    "no_forecast": {
+     "matching": 6504,
+     "correlated": 4689
+    },
+    "no_uncertainty": {
+     "matching": 6502,
+     "correlated": 4688
+    },
+    "no_fallback": {
+     "matching": 6505,
+     "correlated": 4698
+    },
+    "no_joint": {
+     "matching": 6496,
+     "correlated": 4708
+    },
+    "plain_filter": {
+     "matching": 6506,
+     "correlated": 4705
+    },
+    "true_rates": {
+     "matching": 6473,
+     "correlated": 4644
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 105.01,
+    "track": 24.9
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     1,
+     1
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.71,
+   "coverage": {
+    "forecast": 0.92,
+    "filtered": 0.8924489795918366
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1388101793766629,
+    "metis": 0.11414468533173797
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 6713,
+     "correlated": 4777
+    },
+    "static_average": {
+     "matching": 6132,
+     "correlated": 4126
+    },
+    "sliding_window": {
+     "matching": 5908,
+     "correlated": 4029
+    },
+    "metis_full": {
+     "matching": 5923,
+     "correlated": 4027
+    },
+    "no_forecast": {
+     "matching": 5916,
+     "correlated": 4014
+    },
+    "no_uncertainty": {
+     "matching": 5923,
+     "correlated": 4026
+    },
+    "no_fallback": {
+     "matching": 5923,
+     "correlated": 4027
+    },
+    "no_joint": {
+     "matching": 5923,
+     "correlated": 4029
+    },
+    "plain_filter": {
+     "matching": 5924,
+     "correlated": 4019
+    },
+    "true_rates": {
+     "matching": 5890,
+     "correlated": 4009
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 101.99,
+    "track": 24.92
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     1
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.73,
+   "coverage": {
+    "forecast": 0.9244897959183673,
+    "filtered": 0.8918367346938777
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.13223798114784344,
+    "metis": 0.10523661892113481
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 8737,
+     "correlated": 6691
+    },
+    "static_average": {
+     "matching": 7993,
+     "correlated": 5837
+    },
+    "sliding_window": {
+     "matching": 7877,
+     "correlated": 5735
+    },
+    "metis_full": {
+     "matching": 7858,
+     "correlated": 5771
+    },
+    "no_forecast": {
+     "matching": 7862,
+     "correlated": 5773
+    },
+    "no_uncertainty": {
+     "matching": 7870,
+     "correlated": 5779
+    },
+    "no_fallback": {
+     "matching": 7859,
+     "correlated": 5769
+    },
+    "no_joint": {
+     "matching": 7849,
+     "correlated": 5762
+    },
+    "plain_filter": {
+     "matching": 7851,
+     "correlated": 5757
+    },
+    "true_rates": {
+     "matching": 7833,
+     "correlated": 5730
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 109.18,
+    "track": 26.26
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     1,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.74,
+   "coverage": {
+    "forecast": 0.9148979591836733,
+    "filtered": 0.8861224489795919
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.13884851264693018,
+    "metis": 0.11354720383578552
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5553,
+     "correlated": 4027
+    },
+    "static_average": {
+     "matching": 5136,
+     "correlated": 3571
+    },
+    "sliding_window": {
+     "matching": 5010,
+     "correlated": 3450
+    },
+    "metis_full": {
+     "matching": 4985,
+     "correlated": 3456
+    },
+    "no_forecast": {
+     "matching": 4978,
+     "correlated": 3454
+    },
+    "no_uncertainty": {
+     "matching": 4986,
+     "correlated": 3457
+    },
+    "no_fallback": {
+     "matching": 4984,
+     "correlated": 3456
+    },
+    "no_joint": {
+     "matching": 4975,
+     "correlated": 3457
+    },
+    "plain_filter": {
+     "matching": 4978,
+     "correlated": 3461
+    },
+    "true_rates": {
+     "matching": 4991,
+     "correlated": 3432
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 92.92,
+    "track": 24.89
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.64,
+   "coverage": {
+    "forecast": 0.9424489795918369,
+    "filtered": 0.9238775510204081
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.11362739410909331,
+    "metis": 0.0857570306721803
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 5864,
+     "correlated": 4056
+    },
+    "static_average": {
+     "matching": 5203,
+     "correlated": 3508
+    },
+    "sliding_window": {
+     "matching": 5029,
+     "correlated": 3414
+    },
+    "metis_full": {
+     "matching": 5024,
+     "correlated": 3416
+    },
+    "no_forecast": {
+     "matching": 5020,
+     "correlated": 3413
+    },
+    "no_uncertainty": {
+     "matching": 5019,
+     "correlated": 3410
+    },
+    "no_fallback": {
+     "matching": 5023,
+     "correlated": 3418
+    },
+    "no_joint": {
+     "matching": 5035,
+     "correlated": 3415
+    },
+    "plain_filter": {
+     "matching": 5037,
+     "correlated": 3415
+    },
+    "true_rates": {
+     "matching": 5003,
+     "correlated": 3390
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 90.34,
+    "track": 23.19
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.8,
+   "coverage": {
+    "forecast": 0.9048979591836734,
+    "filtered": 0.8685714285714287
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.12516537063314095,
+    "metis": 0.09933112971185497
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4579,
+     "correlated": 3134
+    },
+    "static_average": {
+     "matching": 4185,
+     "correlated": 2897
+    },
+    "sliding_window": {
+     "matching": 4030,
+     "correlated": 2806
+    },
+    "metis_full": {
+     "matching": 4042,
+     "correlated": 2814
+    },
+    "no_forecast": {
+     "matching": 4039,
+     "correlated": 2812
+    },
+    "no_uncertainty": {
+     "matching": 4035,
+     "correlated": 2810
+    },
+    "no_fallback": {
+     "matching": 4042,
+     "correlated": 2812
+    },
+    "no_joint": {
+     "matching": 4038,
+     "correlated": 2811
+    },
+    "plain_filter": {
+     "matching": 4037,
+     "correlated": 2819
+    },
+    "true_rates": {
+     "matching": 4005,
+     "correlated": 2809
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 93.08,
+    "track": 25.45
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.74,
+   "coverage": {
+    "forecast": 0.9038775510204081,
+    "filtered": 0.8677551020408163
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.12638839982981015,
+    "metis": 0.10715536121335195
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S5",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4081,
+     "correlated": 2709
+    },
+    "static_average": {
+     "matching": 3972,
+     "correlated": 2643
+    },
+    "sliding_window": {
+     "matching": 3866,
+     "correlated": 2582
+    },
+    "metis_full": {
+     "matching": 3868,
+     "correlated": 2576
+    },
+    "no_forecast": {
+     "matching": 3866,
+     "correlated": 2573
+    },
+    "no_uncertainty": {
+     "matching": 3867,
+     "correlated": 2575
+    },
+    "no_fallback": {
+     "matching": 3868,
+     "correlated": 2576
+    },
+    "no_joint": {
+     "matching": 3876,
+     "correlated": 2575
+    },
+    "plain_filter": {
+     "matching": 3874,
+     "correlated": 2569
+    },
+    "true_rates": {
+     "matching": 3841,
+     "correlated": 2554
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 83.97,
+    "track": 25.14
+   },
+   "recovery_epochs": {
+    "sliding_window": [
+     2,
+     2
+    ],
+    "metis": [
+     1,
+     1
+    ]
+   },
+   "adapting_fraction": 0.78,
+   "coverage": {
+    "forecast": 0.9328571428571429,
+    "filtered": 0.9016326530612244
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.1202414698817207,
+    "metis": 0.09129582019778647
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2815,
+     "correlated": 1964
+    },
+    "static_average": {
+     "matching": 2740,
+     "correlated": 1855
+    },
+    "sliding_window": {
+     "matching": 2598,
+     "correlated": 1704
+    },
+    "metis_full": {
+     "matching": 2586,
+     "correlated": 1705
+    },
+    "no_forecast": {
+     "matching": 2583,
+     "correlated": 1701
+    },
+    "no_uncertainty": {
+     "matching": 2611,
+     "correlated": 1722
+    },
+    "no_fallback": {
+     "matching": 2585,
+     "correlated": 1702
+    },
+    "no_joint": {
+     "matching": 2585,
+     "correlated": 1705
+    },
+    "plain_filter": {
+     "matching": 2582,
+     "correlated": 1699
+    },
+    "true_rates": {
+     "matching": 2558,
+     "correlated": 1653
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 76.7,
+    "track": 25.17
+   },
+   "adapting_fraction": 0.61,
+   "coverage": {
+    "forecast": 0.8783673469387755,
+    "filtered": 0.8810204081632652
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.22848924576574717,
+    "metis": 0.19070478496107363
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2905,
+     "correlated": 2041
+    },
+    "static_average": {
+     "matching": 2817,
+     "correlated": 1945
+    },
+    "sliding_window": {
+     "matching": 2679,
+     "correlated": 1781
+    },
+    "metis_full": {
+     "matching": 2669,
+     "correlated": 1798
+    },
+    "no_forecast": {
+     "matching": 2671,
+     "correlated": 1792
+    },
+    "no_uncertainty": {
+     "matching": 2699,
+     "correlated": 1803
+    },
+    "no_fallback": {
+     "matching": 2665,
+     "correlated": 1793
+    },
+    "no_joint": {
+     "matching": 2673,
+     "correlated": 1795
+    },
+    "plain_filter": {
+     "matching": 2664,
+     "correlated": 1788
+    },
+    "true_rates": {
+     "matching": 2650,
+     "correlated": 1750
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 79.94,
+    "track": 25.03
+   },
+   "adapting_fraction": 0.54,
+   "coverage": {
+    "forecast": 0.8961224489795918,
+    "filtered": 0.8971428571428568
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.21356710673162055,
+    "metis": 0.17996132452310115
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3765,
+     "correlated": 2670
+    },
+    "static_average": {
+     "matching": 3751,
+     "correlated": 2565
+    },
+    "sliding_window": {
+     "matching": 3520,
+     "correlated": 2414
+    },
+    "metis_full": {
+     "matching": 3513,
+     "correlated": 2415
+    },
+    "no_forecast": {
+     "matching": 3510,
+     "correlated": 2413
+    },
+    "no_uncertainty": {
+     "matching": 3503,
+     "correlated": 2420
+    },
+    "no_fallback": {
+     "matching": 3518,
+     "correlated": 2411
+    },
+    "no_joint": {
+     "matching": 3508,
+     "correlated": 2413
+    },
+    "plain_filter": {
+     "matching": 3511,
+     "correlated": 2410
+    },
+    "true_rates": {
+     "matching": 3448,
+     "correlated": 2372
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 95.18,
+    "track": 26.14
+   },
+   "adapting_fraction": 0.58,
+   "coverage": {
+    "forecast": 0.8855102040816327,
+    "filtered": 0.8848979591836736
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.23588981714743787,
+    "metis": 0.20259737419589902
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3623,
+     "correlated": 2570
+    },
+    "static_average": {
+     "matching": 3573,
+     "correlated": 2465
+    },
+    "sliding_window": {
+     "matching": 3426,
+     "correlated": 2312
+    },
+    "metis_full": {
+     "matching": 3386,
+     "correlated": 2289
+    },
+    "no_forecast": {
+     "matching": 3387,
+     "correlated": 2289
+    },
+    "no_uncertainty": {
+     "matching": 3402,
+     "correlated": 2312
+    },
+    "no_fallback": {
+     "matching": 3387,
+     "correlated": 2293
+    },
+    "no_joint": {
+     "matching": 3390,
+     "correlated": 2283
+    },
+    "plain_filter": {
+     "matching": 3379,
+     "correlated": 2295
+    },
+    "true_rates": {
+     "matching": 3362,
+     "correlated": 2233
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 86.93,
+    "track": 25.63
+   },
+   "adapting_fraction": 0.57,
+   "coverage": {
+    "forecast": 0.8685714285714283,
+    "filtered": 0.8916326530612245
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.2656880076668407,
+    "metis": 0.2229008339806513
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3992,
+     "correlated": 2904
+    },
+    "static_average": {
+     "matching": 3945,
+     "correlated": 2810
+    },
+    "sliding_window": {
+     "matching": 3717,
+     "correlated": 2642
+    },
+    "metis_full": {
+     "matching": 3714,
+     "correlated": 2617
+    },
+    "no_forecast": {
+     "matching": 3714,
+     "correlated": 2614
+    },
+    "no_uncertainty": {
+     "matching": 3724,
+     "correlated": 2648
+    },
+    "no_fallback": {
+     "matching": 3714,
+     "correlated": 2620
+    },
+    "no_joint": {
+     "matching": 3711,
+     "correlated": 2614
+    },
+    "plain_filter": {
+     "matching": 3706,
+     "correlated": 2611
+    },
+    "true_rates": {
+     "matching": 3663,
+     "correlated": 2583
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 87.8,
+    "track": 27.23
+   },
+   "adapting_fraction": 0.68,
+   "coverage": {
+    "forecast": 0.8836734693877553,
+    "filtered": 0.8885714285714286
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.2470560768399258,
+    "metis": 0.20875472985806406
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2654,
+     "correlated": 1798
+    },
+    "static_average": {
+     "matching": 2625,
+     "correlated": 1756
+    },
+    "sliding_window": {
+     "matching": 2482,
+     "correlated": 1686
+    },
+    "metis_full": {
+     "matching": 2474,
+     "correlated": 1678
+    },
+    "no_forecast": {
+     "matching": 2474,
+     "correlated": 1677
+    },
+    "no_uncertainty": {
+     "matching": 2484,
+     "correlated": 1694
+    },
+    "no_fallback": {
+     "matching": 2471,
+     "correlated": 1677
+    },
+    "no_joint": {
+     "matching": 2471,
+     "correlated": 1674
+    },
+    "plain_filter": {
+     "matching": 2469,
+     "correlated": 1670
+    },
+    "true_rates": {
+     "matching": 2440,
+     "correlated": 1647
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 81.93,
+    "track": 24.85
+   },
+   "adapting_fraction": 0.73,
+   "coverage": {
+    "forecast": 0.8773469387755103,
+    "filtered": 0.8846938775510204
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.2271563252489466,
+    "metis": 0.19309623261447428
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2699,
+     "correlated": 1794
+    },
+    "static_average": {
+     "matching": 2674,
+     "correlated": 1736
+    },
+    "sliding_window": {
+     "matching": 2545,
+     "correlated": 1657
+    },
+    "metis_full": {
+     "matching": 2528,
+     "correlated": 1639
+    },
+    "no_forecast": {
+     "matching": 2528,
+     "correlated": 1634
+    },
+    "no_uncertainty": {
+     "matching": 2542,
+     "correlated": 1634
+    },
+    "no_fallback": {
+     "matching": 2525,
+     "correlated": 1649
+    },
+    "no_joint": {
+     "matching": 2530,
+     "correlated": 1637
+    },
+    "plain_filter": {
+     "matching": 2527,
+     "correlated": 1648
+    },
+    "true_rates": {
+     "matching": 2537,
+     "correlated": 1640
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 80.73,
+    "track": 24.68
+   },
+   "adapting_fraction": 0.54,
+   "coverage": {
+    "forecast": 0.8869387755102041,
+    "filtered": 0.8912244897959185
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.22364973842580044,
+    "metis": 0.18825341138247884
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S6",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2490,
+     "correlated": 1670
+    },
+    "static_average": {
+     "matching": 2506,
+     "correlated": 1651
+    },
+    "sliding_window": {
+     "matching": 2399,
+     "correlated": 1536
+    },
+    "metis_full": {
+     "matching": 2384,
+     "correlated": 1536
+    },
+    "no_forecast": {
+     "matching": 2388,
+     "correlated": 1537
+    },
+    "no_uncertainty": {
+     "matching": 2388,
+     "correlated": 1546
+    },
+    "no_fallback": {
+     "matching": 2388,
+     "correlated": 1539
+    },
+    "no_joint": {
+     "matching": 2380,
+     "correlated": 1532
+    },
+    "plain_filter": {
+     "matching": 2390,
+     "correlated": 1539
+    },
+    "true_rates": {
+     "matching": 2369,
+     "correlated": 1541
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 86.4,
+    "track": 26.38
+   },
+   "adapting_fraction": 0.67,
+   "coverage": {
+    "forecast": 0.8944897959183673,
+    "filtered": 0.899387755102041
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.19863779176390728,
+    "metis": 0.16568252643787046
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 0,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2213,
+     "correlated": 1433
+    },
+    "static_average": {
+     "matching": 1833,
+     "correlated": 1187
+    },
+    "sliding_window": {
+     "matching": 1968,
+     "correlated": 1268
+    },
+    "metis_full": {
+     "matching": 1812,
+     "correlated": 1093
+    },
+    "no_forecast": {
+     "matching": 1811,
+     "correlated": 1093
+    },
+    "no_uncertainty": {
+     "matching": 1811,
+     "correlated": 1100
+    },
+    "no_fallback": {
+     "matching": 1812,
+     "correlated": 1093
+    },
+    "no_joint": {
+     "matching": 1809,
+     "correlated": 1097
+    },
+    "plain_filter": {
+     "matching": 1813,
+     "correlated": 1096
+    },
+    "true_rates": {
+     "matching": 1637,
+     "correlated": 969
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 78.74,
+    "track": 23.98
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.2689795918367347,
+    "filtered": 0.840408163265306
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7434428138894593,
+    "metis": 0.5266673731575229
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 1,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3005,
+     "correlated": 2105
+    },
+    "static_average": {
+     "matching": 2516,
+     "correlated": 1669
+    },
+    "sliding_window": {
+     "matching": 2705,
+     "correlated": 1842
+    },
+    "metis_full": {
+     "matching": 2461,
+     "correlated": 1628
+    },
+    "no_forecast": {
+     "matching": 2466,
+     "correlated": 1623
+    },
+    "no_uncertainty": {
+     "matching": 2461,
+     "correlated": 1630
+    },
+    "no_fallback": {
+     "matching": 2461,
+     "correlated": 1628
+    },
+    "no_joint": {
+     "matching": 2465,
+     "correlated": 1645
+    },
+    "plain_filter": {
+     "matching": 2452,
+     "correlated": 1639
+    },
+    "true_rates": {
+     "matching": 2221,
+     "correlated": 1402
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 80.62,
+    "track": 23.85
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.2512244897959184,
+    "filtered": 0.8130612244897958
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7549101873967111,
+    "metis": 0.54136964866019
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 2,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3240,
+     "correlated": 2118
+    },
+    "static_average": {
+     "matching": 2716,
+     "correlated": 1714
+    },
+    "sliding_window": {
+     "matching": 2778,
+     "correlated": 1824
+    },
+    "metis_full": {
+     "matching": 2619,
+     "correlated": 1674
+    },
+    "no_forecast": {
+     "matching": 2616,
+     "correlated": 1671
+    },
+    "no_uncertainty": {
+     "matching": 2620,
+     "correlated": 1671
+    },
+    "no_fallback": {
+     "matching": 2619,
+     "correlated": 1674
+    },
+    "no_joint": {
+     "matching": 2611,
+     "correlated": 1675
+    },
+    "plain_filter": {
+     "matching": 2613,
+     "correlated": 1671
+    },
+    "true_rates": {
+     "matching": 2433,
+     "correlated": 1524
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 77.35,
+    "track": 22.16
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.2330612244897959,
+    "filtered": 0.8206122448979591
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7434583046882426,
+    "metis": 0.5316753305588903
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 3,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3101,
+     "correlated": 2172
+    },
+    "static_average": {
+     "matching": 2895,
+     "correlated": 1878
+    },
+    "sliding_window": {
+     "matching": 3050,
+     "correlated": 2064
+    },
+    "metis_full": {
+     "matching": 2861,
+     "correlated": 1906
+    },
+    "no_forecast": {
+     "matching": 2858,
+     "correlated": 1905
+    },
+    "no_uncertainty": {
+     "matching": 2856,
+     "correlated": 1910
+    },
+    "no_fallback": {
+     "matching": 2861,
+     "correlated": 1906
+    },
+    "no_joint": {
+     "matching": 2855,
+     "correlated": 1910
+    },
+    "plain_filter": {
+     "matching": 2853,
+     "correlated": 1910
+    },
+    "true_rates": {
+     "matching": 2586,
+     "correlated": 1711
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 80.29,
+    "track": 25.4
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.2477551020408163,
+    "filtered": 0.8146938775510203
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7558827889979834,
+    "metis": 0.5326024758703861
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 4,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4294,
+     "correlated": 2816
+    },
+    "static_average": {
+     "matching": 3755,
+     "correlated": 2427
+    },
+    "sliding_window": {
+     "matching": 3931,
+     "correlated": 2596
+    },
+    "metis_full": {
+     "matching": 3630,
+     "correlated": 2363
+    },
+    "no_forecast": {
+     "matching": 3619,
+     "correlated": 2363
+    },
+    "no_uncertainty": {
+     "matching": 3619,
+     "correlated": 2361
+    },
+    "no_fallback": {
+     "matching": 3630,
+     "correlated": 2363
+    },
+    "no_joint": {
+     "matching": 3626,
+     "correlated": 2360
+    },
+    "plain_filter": {
+     "matching": 3622,
+     "correlated": 2357
+    },
+    "true_rates": {
+     "matching": 3379,
+     "correlated": 2125
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 83.8,
+    "track": 23.54
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.2489795918367347,
+    "filtered": 0.8236734693877552
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7320268340710027,
+    "metis": 0.515141681387825
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 5,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 3424,
+     "correlated": 2461
+    },
+    "static_average": {
+     "matching": 3175,
+     "correlated": 2231
+    },
+    "sliding_window": {
+     "matching": 3264,
+     "correlated": 2291
+    },
+    "metis_full": {
+     "matching": 3003,
+     "correlated": 2087
+    },
+    "no_forecast": {
+     "matching": 2994,
+     "correlated": 2083
+    },
+    "no_uncertainty": {
+     "matching": 2997,
+     "correlated": 2089
+    },
+    "no_fallback": {
+     "matching": 3003,
+     "correlated": 2087
+    },
+    "no_joint": {
+     "matching": 3006,
+     "correlated": 2088
+    },
+    "plain_filter": {
+     "matching": 3002,
+     "correlated": 2082
+    },
+    "true_rates": {
+     "matching": 2746,
+     "correlated": 1890
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 79.13,
+    "track": 22.41
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.25918367346938775,
+    "filtered": 0.823265306122449
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7358666160729317,
+    "metis": 0.519979376361004
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 6,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 2598,
+     "correlated": 1671
+    },
+    "static_average": {
+     "matching": 2360,
+     "correlated": 1481
+    },
+    "sliding_window": {
+     "matching": 2417,
+     "correlated": 1598
+    },
+    "metis_full": {
+     "matching": 2285,
+     "correlated": 1411
+    },
+    "no_forecast": {
+     "matching": 2283,
+     "correlated": 1412
+    },
+    "no_uncertainty": {
+     "matching": 2284,
+     "correlated": 1422
+    },
+    "no_fallback": {
+     "matching": 2285,
+     "correlated": 1411
+    },
+    "no_joint": {
+     "matching": 2277,
+     "correlated": 1411
+    },
+    "plain_filter": {
+     "matching": 2277,
+     "correlated": 1410
+    },
+    "true_rates": {
+     "matching": 2123,
+     "correlated": 1269
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 79.94,
+    "track": 26.05
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.2736734693877551,
+    "filtered": 0.8359183673469387
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7288667115994558,
+    "metis": 0.5141343311643661
+   }
+  },
+  {
+   "split": "validation",
+   "scenario": "S7",
+   "distance": 5,
+   "index": 7,
+   "basis": "x",
+   "shots": 100000,
+   "failures": {
+    "static_initial": {
+     "matching": 4374,
+     "correlated": 3074
+    },
+    "static_average": {
+     "matching": 3573,
+     "correlated": 2370
+    },
+    "sliding_window": {
+     "matching": 3752,
+     "correlated": 2546
+    },
+    "metis_full": {
+     "matching": 3425,
+     "correlated": 2276
+    },
+    "no_forecast": {
+     "matching": 3423,
+     "correlated": 2281
+    },
+    "no_uncertainty": {
+     "matching": 3427,
+     "correlated": 2282
+    },
+    "no_fallback": {
+     "matching": 3425,
+     "correlated": 2276
+    },
+    "no_joint": {
+     "matching": 3415,
+     "correlated": 2263
+    },
+    "plain_filter": {
+     "matching": 3408,
+     "correlated": 2260
+    },
+    "true_rates": {
+     "matching": 3165,
+     "correlated": 2010
+    }
+   },
+   "ms_per_epoch": {
+    "decode": 82.53,
+    "track": 22.63
+   },
+   "adapting_fraction": 0.98,
+   "coverage": {
+    "forecast": 0.2463265306122449,
+    "filtered": 0.7946938775510204
+   },
+   "log_rate_rmse": {
+    "sliding_window": 0.7411471616321245,
+    "metis": 0.5326819289384306
+   }
+  }
+ ]
+}

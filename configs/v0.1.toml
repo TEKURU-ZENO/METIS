@@ -1,0 +1,15 @@
+# Study design. Tuned settings are written to configs/frozen.toml by `python -m metis tune`.
+root_seed = 20261224
+epochs = 100
+shots = 1000
+base_p = 0.003
+distances = [3, 5]
+scenarios = ["S1", "S2", "S3", "S4", "S5", "S6", "S7"]
+primary = ["S3", "S4", "S5", "S6"]   # scenarios that may support the main claim
+headroom_cutoff = 0.05               # drop a primary scenario below this gain
+harm_limit = 1.02                    # S1: upper 95% bound on METIS / static
+
+[trajectories]
+headroom = 24
+validation = 8
+test = 24
