@@ -1,0 +1,44 @@
+0 already done, 216 to run
+waiting for 3 GB of free memory
+models ready after 266s
+6/216 in 20.4 min, 3 running, 1.8 GB free
+12/216 in 27.0 min, 4 running, 0.7 GB free
+18/216 in 34.5 min, 4 running, 0.1 GB free
+24/216 in 64.1 min, 4 running, 1.1 GB free
+30/216 in 68.6 min, 6 running, 1.0 GB free
+36/216 in 71.8 min, 1 running, 0.7 GB free
+--- restarted 2026-12-25 10:08:32 after the first run stopped at 40/216 with no error ---
+40 already done, 176 to run
+waiting for 3 GB of free memory
+models ready after 1122s
+6/176 in 32.1 min, 6 running, 2.5 GB free
+12/176 in 34.4 min, 6 running, 1.3 GB free
+18/176 in 44.4 min, 6 running, 3.2 GB free
+24/176 in 48.6 min, 6 running, 2.6 GB free
+30/176 in 51.1 min, 6 running, 4.0 GB free
+36/176 in 59.9 min, 4 running, 1.4 GB free
+42/176 in 63.9 min, 6 running, 2.8 GB free
+48/176 in 66.3 min, 6 running, 1.9 GB free
+54/176 in 78.4 min, 6 running, 2.2 GB free
+60/176 in 83.0 min, 6 running, 2.9 GB free
+66/176 in 86.2 min, 6 running, 1.6 GB free
+72/176 in 125.3 min, 6 running, 0.9 GB free
+78/176 in 158.8 min, 3 running, 0.6 GB free
+84/176 in 167.0 min, 6 running, 5.2 GB free
+90/176 in 177.9 min, 6 running, 4.5 GB free
+96/176 in 182.1 min, 6 running, 6.8 GB free
+102/176 in 184.4 min, 6 running, 5.3 GB free
+108/176 in 195.4 min, 6 running, 4.2 GB free
+114/176 in 200.1 min, 6 running, 5.2 GB free
+120/176 in 201.5 min, 6 running, 5.1 GB free
+126/176 in 212.7 min, 6 running, 4.0 GB free
+132/176 in 218.1 min, 6 running, 5.0 GB free
+138/176 in 220.8 min, 6 running, 5.1 GB free
+144/176 in 232.0 min, 6 running, 5.8 GB free
+150/176 in 236.2 min, 6 running, 6.5 GB free
+156/176 in 238.6 min, 6 running, 6.5 GB free
+162/176 in 248.6 min, 6 running, 5.7 GB free
+168/176 in 252.6 min, 6 running, 6.5 GB free
+174/176 in 254.7 min, 2 running, 7.4 GB free
+176/176 in 255.5 min, 0 running, 7.1 GB free
+--- exit code 0 at 2026-12-25 14:24:06, 216/216 saved ---
